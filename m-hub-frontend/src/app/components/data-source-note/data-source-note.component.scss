@@ -1,0 +1,23 @@
+@use '@angular/material' as mat;
+@use '../../../theme-setup' as vars;
+
+// the lighter secondary shades are too pale for text of this size in some customizations
+$note-text: mat.get-color-from-palette(vars.$my-secondary, 700);
+
+:host {
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+    color: $note-text;
+}
+
+.data-source-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba($note-text, 0.4);
+    text-underline-offset: 2px;
+
+    &:hover {
+        text-decoration-color: currentColor;
+    }
+}

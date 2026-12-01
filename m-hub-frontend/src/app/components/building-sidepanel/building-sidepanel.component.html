@@ -1,9 +1,6 @@
 <ng-container *ngIf="building; else noBuildingData">
     <div class="building-info-panel">
         <header class="building-info-header">
-            <!-- <button mat-icon-button class="expand-button" [ngClass]="{ 'rotated-button': isMobile }" (click)="openStructureViewPanel()">
-                <mat-icon>arrow_back_ios</mat-icon>
-            </button> -->
             <button mat-icon-button class="expand-button" matTooltip="Gebäudedetails öffnen" matTooltipPosition="before" matTooltipShowDelay="400" (click)="openStructureViewPanel()">
                 <mat-icon>launch</mat-icon>
             </button>
@@ -41,6 +38,7 @@
     
             <echarts [options]="usagePieChartOptions" class="chart-container"></echarts>
             <echarts [options]="materialsPieChartOptions" class="chart-container materials-chart-container"></echarts>
+            <app-data-source-note class="chart-source" />
         
             <mat-divider />
         

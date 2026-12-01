@@ -15,6 +15,7 @@ import { NgxEchartsModule } from 'ngx-echarts';
 
 import { MaterialPassService } from '../../services/material-pass/material-pass.service';
 import { materialPieData } from '../../utils/material-group-colors';
+import { DataSourceNoteComponent } from '../data-source-note/data-source-note.component';
 
 interface StockRow {
   period: string;
@@ -39,7 +40,8 @@ interface StockRow {
     MatTooltipModule,
     MatFormFieldModule,
     MatSelectModule,
-    NgxEchartsModule
+    NgxEchartsModule,
+    DataSourceNoteComponent
   ],
   templateUrl: './urban-stock.component.html',
   styleUrl: './urban-stock.component.scss'

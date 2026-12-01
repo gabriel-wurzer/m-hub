@@ -23,6 +23,7 @@ import { UserService } from '../../services/user/user.service';
 import { AuthenticationService } from '../../services/authentication/authentication.service';
 import { EntityContext } from '../../models/entity-context';
 import { UserBuildingButtonComponent } from '../buttons/user-building-button/user-building-button.component';
+import { DataSourceNoteComponent } from '../data-source-note/data-source-note.component';
 
 @Component({
   selector: 'app-building-sidepanel',
@@ -37,7 +38,8 @@ import { UserBuildingButtonComponent } from '../buttons/user-building-button/use
     MatTooltipModule,
     NgxEchartsModule, 
     DocumentListComponent,
-    UserBuildingButtonComponent
+    UserBuildingButtonComponent,
+    DataSourceNoteComponent
   ],
   templateUrl: './building-sidepanel.component.html',
   styleUrl: './building-sidepanel.component.scss'

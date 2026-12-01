@@ -21,6 +21,7 @@ import { Building } from '../../models/building';
 import { Period, PeriodLabels } from '../../enums/period.enum';
 import { Usage, UsageLabels } from '../../enums/usage.enum';
 import { DocumentListComponent } from "../document-list/document-list.component";
+import { DataSourceNoteComponent } from '../data-source-note/data-source-note.component';
 import { MdabMaterialGroup } from '../../enums/mdab-material-group.enum';
 import { materialPieData } from '../../utils/material-group-colors';
 import { usagePieEntry } from '../../utils/usage-colors';
@@ -49,7 +50,7 @@ type ObjectImageVm = {
 @Component({
   selector: 'app-structure-details',
   standalone: true,
-  imports: [CommonModule, MatIconModule, MatButtonModule, MatDividerModule, MatExpansionModule, MatProgressSpinnerModule, MatListModule, MatTooltipModule, MatSnackBarModule, DocumentListComponent, NgxEchartsModule],
+  imports: [CommonModule, MatIconModule, MatButtonModule, MatDividerModule, MatExpansionModule, MatProgressSpinnerModule, MatListModule, MatTooltipModule, MatSnackBarModule, DocumentListComponent, DataSourceNoteComponent, NgxEchartsModule],
   templateUrl: './structure-details.component.html',
   styleUrl: './structure-details.component.scss'
 })

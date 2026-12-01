@@ -19,6 +19,7 @@ import {
   MaterialReference,
   getRelevantMaterialGroups
 } from '../../services/filter/filter.service';
+import { DataSourceNoteComponent } from '../data-source-note/data-source-note.component';
 import { animate, style, transition, trigger } from '@angular/animations';
 
 
@@ -34,7 +35,8 @@ import { animate, style, transition, trigger } from '@angular/animations';
     MatChipsModule,
     ReactiveFormsModule,
     CommonModule,
-    MatOptionModule
+    MatOptionModule,
+    DataSourceNoteComponent
   ],
   templateUrl: './filter-menu.component.html',
   styleUrl: './filter-menu.component.scss',
