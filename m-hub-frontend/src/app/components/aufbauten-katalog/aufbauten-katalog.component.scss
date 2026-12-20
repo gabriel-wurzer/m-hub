@@ -92,6 +92,22 @@
     background: #e6eef7;
     color: #1e5794;
   }
+
+  &.nutzereingabe {
+    background: #fdf1dd;
+    color: #8a5a12;
+  }
+
+  &.referenz {
+    background: #f1ecf7;
+    color: #5a3e86;
+  }
+
+  // Am einzelnen Aufbau, wenn er aus einer anderen Quelle kommt als die Zelle.
+  &.klein {
+    font-size: 0.6rem;
+    margin-left: 6px;
+  }
 }
 
 .k-chapter {

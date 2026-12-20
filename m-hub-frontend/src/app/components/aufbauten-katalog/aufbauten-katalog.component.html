@@ -30,7 +30,9 @@
     <p class="k-legend">
       Leserichtung: Wände innen → außen, Böden und Dächer oben → unten. Anteil = Häufigkeit unter den erhobenen Aufbauten.
       <span class="badge-legend"><span class="quelle-badge">gemessen</span> aus erhobenen Aufbauten,
-      <span class="quelle-badge modell">Modell</span> vom Markov-Modell ergänzt, wo keine Messung vorliegt.</span>
+      <span class="quelle-badge nutzereingabe">Nutzereingabe</span> aus erfassten Bauteilen,
+      <span class="quelle-badge referenz">Referenz</span> fachlicher Vorschlag ohne Messung,
+      <span class="quelle-badge modell">Modell</span> vom Markov-Modell ergänzt.</span>
     </p>
 
     <section class="k-chapter" *ngFor="let ch of chapters">
@@ -49,13 +51,15 @@
               <td class="col-lage">{{ cell.ort_label }}</td>
               <td class="col-bauteil">
                 <span class="bauteil-name">{{ cell.art_label }}</span>
-                <span class="quelle-badge" [class.modell]="cell.quelle === 'modell'">{{ cell.quelle === 'modell' ? 'Modell' : 'gemessen' }}</span>
+                <span class="quelle-badge" [ngClass]="cell.quelle">{{ quelleLabel(cell.quelle) }}</span>
                 <span class="orient">{{ orientationHint(cell.art) }}</span>
               </td>
               <td class="col-aufbau">
                 <div class="aufbau" *ngFor="let a of cell.aufbauten">
                   <span class="anteil">{{ pct(a.anteil) }} %</span>
                   <span class="folge">{{ a.folge.join(' → ') }}</span>
+                  <span class="quelle-badge klein" *ngIf="a.quelle && a.quelle !== cell.quelle"
+                        [ngClass]="a.quelle">{{ quelleLabel(a.quelle) }}</span>
                 </div>
               </td>
             </tr>

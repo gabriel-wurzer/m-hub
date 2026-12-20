@@ -115,7 +115,7 @@ export class AufbautenKatalogComponent implements OnInit {
             ch.period,
             cell.ort_label,
             cell.art_label,
-            cell.quelle === 'modell' ? 'Modell' : 'gemessen',
+            this.quelleLabel(a.quelle ?? cell.quelle),
             this.pct(a.anteil),
             a.folge.join(' → ')
           ].join(sep));
@@ -146,5 +146,21 @@ export class AufbautenKatalogComponent implements OnInit {
     this.chapters = res.period_order
       .filter(p => byPeriod.has(p))
       .map(period => ({ period, cells: byPeriod.get(period)! }));
+  }
+
+  /** Beschriftung des Quellen-Badges. Vier Werte, nicht zwei: vorher stand an
+   *  jeder Zelle "gemessen", die nicht vom Modell kam, also auch an der
+   *  ab-2000-Referenz, die nie jemand vermessen hat. */
+  quelleLabel(quelle: string): string {
+    switch (quelle) {
+      case 'gemessen': return 'gemessen';
+      case 'modell': return 'Modell';
+      case 'referenz': return 'Referenz';
+      case 'nutzereingabe': return 'Nutzereingabe';
+      // Alles Unbekannte ist ausdruecklich NICHT "gemessen". Genau diese
+      // Grosszuegigkeit war der urspruengliche Fehler: was nicht als Modell
+      // erkannt wurde, galt als Messung.
+      default: return 'unbekannte Quelle';
+    }
   }
 }

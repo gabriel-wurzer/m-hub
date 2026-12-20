@@ -5,6 +5,10 @@ import { Observable } from 'rxjs';
 export interface Aufbau {
   folge: string[];
   anteil: number;
+  /** Woher genau dieser Aufbau stammt. Das Etikett der Zelle sagt nur, was in
+   *  ihr ueberwiegt; eine Nutzereingabe in einer sonst vermessenen Zelle waere
+   *  darin nicht zu erkennen. */
+  quelle?: 'gemessen' | 'nutzereingabe' | 'referenz' | 'modell' | string;
 }
 
 export interface CatalogCell {
@@ -13,7 +17,12 @@ export interface CatalogCell {
   art: string;
   ort_label: string;
   art_label: string;
-  quelle: 'gemessen' | 'modell' | string;
+  /** Woher die Zeile stammt. 'gemessen' ist den elf Vermessungen vorbehalten;
+   *  'referenz' ist der KI-Vorschlag fuer ab 2000, 'nutzereingabe' kommt aus
+   *  dem Betrieb, 'modell' hat das Markov-Modell ergaenzt. */
+  quelle: 'gemessen' | 'nutzereingabe' | 'referenz' | 'modell' | string;
+  /** Zeilenzahl je Quelle in dieser Zelle. */
+  quellen?: Record<string, number>;
   n: number;
   aufbauten: Aufbau[];
 }
