@@ -1,0 +1,419 @@
+obj,bauperiode,ort,art,mat,mat_gruppiert,nettoflaeche
+Use Case 6_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.16; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.16; Putz, 0.025)",82.646002
+Use Case 6_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)",36.528002
+Use Case 6_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.46; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.46; Putz, 0.025)",88.663172
+Use Case 6_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)",284.190002
+Use Case 6_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.28; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.28; Putz, 0.025)",31.165002
+Use Case 6_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.53; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.53; Putz, 0.025)",206.461202
+Use Case 6_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)",103.250002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Beton, 0.150; Putz, 0.015; Heraklith, 0.026; Ziegel, 0.264; Putz, 0.015)","(Beton, 0.15; Putz, 0.015; Heraklith, 0.026; Ziegel, 0.264; Putz, 0.015)",22.050002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Beton, 0.150; Putz, 0.015; Heraklith, 0.015; Ziegel, 0.155; Putz, 0.015)","(Beton, 0.15; Putz, 0.015; Heraklith, 0.015; Ziegel, 0.155; Putz, 0.015)",11.830002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.015; Ziegel, 0.155; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.015; Ziegel, 0.155; Putz, 0.015)",31.060002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Heraklith, 0.014; Ziegel, 0.136; Putz, 0.015)","(Putz, 0.015; Heraklith, 0.014; Ziegel, 0.136; Putz, 0.015)",35.350002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.014; Ziegel, 0.136; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.014; Ziegel, 0.136; Putz, 0.015)",31.113502
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.03; Ziegel, 0.3; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Heraklith, 0.03; Ziegel, 0.3; Putz, 0.015)",20.366002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Heraklith, 0.006; Ziegel, 0.064; Putz, 0.015)","(Putz, 0.015; Heraklith, 0.006; Ziegel, 0.064; Putz, 0.015)",22.410002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Heraklith, 0.046; Ziegel, 0.464; Putz, 0.015)","(Putz, 0.015; Heraklith, 0.046; Ziegel, 0.464; Putz, 0.015)",34.712002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Heraklith, 0.029; Ziegel, 0.291; Putz, 0.015)","(Putz, 0.015; Heraklith, 0.029; Ziegel, 0.291; Putz, 0.015)",5.808002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.03920; Heraklith, 0.10080)","(Putz, 0.0392; Heraklith, 0.1008)",20.912002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.02800; Heraklith, 0.07200)","(Putz, 0.028; Heraklith, 0.072)",56.900002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Rigips, 0.03000; Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Rigips, 0.03; Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",9.560002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Ytong, 0.08000)","(Ytong, 0.08)",38.420002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",6.970002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.47; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.47; Putz, 0.015)",51.120002
+Use Case 6_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.47; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.47; Putz, 0.015)",23.590002
+Use Case 6_Auswertung,bis 1918,DG,FB,"(Ziegel, 0.045; Schüttung, 0.070; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.005; Putz, 0.015)","(Ziegel, 0.045; Schüttung, 0.07; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",214.030002
+Use Case 6_Auswertung,bis 1918,DG,FB,"(Holz, 0.02500; Holz (Tramdecke), b=0.21 h=0.18 l=3.70 5Stk. e=0.62; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Holz, 0.025; Holz, 0.0; Stroh, 0.005; Putz, 0.015)",11.470002
+Use Case 6_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.00800; Fliesenkleber, 0.00400; Beton (Estrich), 0.05000; Holz, 0.03000; Schüttung, 0.10000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Fliesen, 0.008; Fliesenkleber, 0.004; Estrich, 0.05; Holz, 0.03; Schüttung, 0.1; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",16.520002
+Use Case 6_Auswertung,bis 1918,RG,FB,"(Naturstein (Schiefer), 0.00800; Kleber, 0.00400; Beton (Estrich), 0.05000; Schüttung, 0.10000; Holz, 0.03000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Naturstein, 0.008; Fliesenkleber, 0.004; Estrich, 0.05; Schüttung, 0.1; Holz, 0.03; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",25.900002
+Use Case 6_Auswertung,bis 1918,RG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Schüttung, 0.10000; Holz, 0.03000; Putzträger (Holz), 0.02000)","(Teppich, 0.01; Estrich, 0.05; Schüttung, 0.1; Holz, 0.03; Holz, 0.02)",32.700002
+Use Case 6_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.06000; Fliesenkleber, 0.00400; Beton (Estrich), 0.05000; Schüttung, 0.10000; Holz, 0.03000; Putzträger (Holz), 0.02000)","(Fliesen, 0.06; Fliesenkleber, 0.004; Estrich, 0.05; Schüttung, 0.1; Holz, 0.03; Holz, 0.02)",119.300002
+Use Case 6_Auswertung,bis 1918,KG,FB,"(Beton (Estrich), 0.08; Schüttung, 0.150; Ziegel (Tonnengewölbe), 0.250; Stahl (Stahlträger), b=0.30 h=0.01 l=5.00 4Stk.)","(Estrich, 0.08; Schüttung, 0.15; Ziegel, 0.25; Stahl, 0.0)",32.500002
+Use Case 6_Auswertung,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz, 0.00000; Holz (Sparren), b=0.15 h=0.12 l=6.79 42Stk. e=0.45; Holz (Längspfetten), b=0.15 h=0.15 l=19.00 6Stk. e=2.26)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",257.862612
+Use Case 6_Auswertung,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Sparren), b=0.15 h=0.12 l=5.60 20Stk. e=0.72; Holz (Längspfetten), b=0.15 h=0.15 l=16.15 3Stk. e=1.88)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0)",80.512942
+Use Case 1_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.175; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.175; Putz, 0.025)",11.115502
+Use Case 1_Auswertung,bis 1918,DG,AW,"(Putz, 0.01; Ziegel, 0.25; Putz, 0.005)","(Putz, 0.01; Ziegel, 0.25; Putz, 0.005)",41.287502
+Use Case 1_Auswertung,bis 1918,DG,AW,"(STB, 0.20000)","(Beton, 0.2)",63.525002
+Use Case 1_Auswertung,bis 1918,DG,AW,"(Ziegel, 0.25000)","(Ziegel, 0.25)",53.948502
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.21; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.21; Putz, 0.025)",56.212002
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.225; Putz, 0.02; Styropor, 0.1; Putz, 0.005)","(Putz, 0.015; Ziegel, 0.225; Putz, 0.02; Styropor, 0.1; Putz, 0.005)",12.440002
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.225; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.225; Putz, 0.025)",61.474002
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.44; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.44; Putz, 0.025)",134.015002
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.425; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.425; Putz, 0.025)",171.636402
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.275; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.275; Putz, 0.025)",164.854802
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.29; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.29; Putz, 0.025)",71.870002
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.175; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.175; Putz, 0.025)",39.171802
+Use Case 1_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.49; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.49; Putz, 0.025)",31.349002
+Use Case 1_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.425; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.425; Putz, 0.025)",94.047002
+Use Case 1_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.575; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.575; Putz, 0.025)",58.232002
+Use Case 1_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.46000)","(Ziegel, 0.46)",0.855602
+Use Case 1_Auswertung,bis 1918,DG,IW,"(Putz, 0.015; Ziegel, 0.235; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.235; Putz, 0.015)",23.914002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.235; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.235; Putz, 0.015)",62.920002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=2.60 24Stk. e=1.01; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",38.220002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=2.60 5Stk. e=0.63; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",8.249602
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=2.60 10Stk. e=0.71; Rigips, 0.01500; Fliesen, 0.00400)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015; Fliesen, 0.004)",18.374402
+Use Case 1_Auswertung,bis 1918,RG,AW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=3.20 20Stk. e=0.82; Putz, 0.015; Ziegel, 0.29; Putz, 0.025)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Putz, 0.015; Ziegel, 0.29; Putz, 0.025)",52.480002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.3; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.3; Putz, 0.015)",46.740002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.45; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.45; Putz, 0.015)",84.595002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=3.20 7Stk. e=0.68; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",15.136002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=3.20 5Stk. e=0.90; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",14.393602
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 h=0.06 l=3.20 14Stk. e=0.82; Rigips, 0.01500; Fliesen, 0.00400)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015; Fliesen, 0.004)",36.748802
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil), b=- h=0.06 l=2.90 13Stk. e=0.66; Putz, 0.015; Ziegel, 0.15; Putz, 0.015)","(Rigips, 0.015; Stahl, 0.0; Putz, 0.015; Ziegel, 0.15; Putz, 0.015)",24.150002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil), b=- h=0.06 l=2.90 9Stk. e=0.65; Putz, 0.015; Ziegel, 0.15; Putz, 0.015)","(Rigips, 0.015; Stahl, 0.0; Putz, 0.015; Ziegel, 0.15; Putz, 0.015)",16.450002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil), b=- h=0.06 l=2.90 28Stk. e=0.64; Putz, 0.015; Ziegel, 0.3; Putz, 0.015)","(Rigips, 0.015; Stahl, 0.0; Putz, 0.015; Ziegel, 0.3; Putz, 0.015)",50.540002
+Use Case 1_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.05 l=3.20 5Stk. e=0.90; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",14.393602
+Use Case 1_Auswertung,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.6; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.6; Putz, 0.015)",41.876002
+Use Case 1_Auswertung,bis 1918,DG,FB,"(Fliesen, 0.00800; Fliesenkleber, 0.00150; Beton (Estrich), 0.06000; Stahlmatte, 0.00000; Styropor, 0.14000; Hartschaumplatte, 0.14000; STB, 0.14000)","(Fliesen, 0.008; Fliesenkleber, 0.0015; Estrich, 0.06; Stahl, 0.0; Styropor, 0.14; Styropor, 0.14; Beton, 0.14)",14.710002
+Use Case 1_Auswertung,bis 1918,DG,FB,"(Beton (Estrich), 0.06000; Stahlmatte, 0.00000; Hartschaumplatte, 0.14000; STB, 0.18000)","(Estrich, 0.06; Stahl, 0.0; Styropor, 0.14; Beton, 0.18)",161.770002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Holz (Parkett), 0.02000; Beton (Estrich), 0.06000; Stahlmatte, 0.00000; Folie, 0.00025; Mineralwolle, 0.00700; Holz, 0.01500)","(Holz, 0.02; Estrich, 0.06; Stahl, 0.0; Diverse Kunststoffe, 0.00025; Mineralwolle, 0.007; Holz, 0.015)",161.610002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.00800; Fliesenkleber, 0.00150; Beton (Estrich), 0.06000; Stahlmatte, 0.00000; STB, 0.18000)","(Fliesen, 0.008; Fliesenkleber, 0.0015; Estrich, 0.06; Stahl, 0.0; Beton, 0.18)",25.650002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.00800; Fliesenkleber, 0.00150; Beton (Estrich), 0.06000; Stahlmatte, 0.00000; Schüttung, 0.02000; Holz, 0.03000; Holz (Tramdecke), b=0.08 h=0.15 l=4.70 30Stk. e=1.00; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Fliesen, 0.008; Fliesenkleber, 0.0015; Estrich, 0.06; Stahl, 0.0; Schüttung, 0.02; Holz, 0.03; Holz, 0.0; Stroh, 0.005; Putz, 0.015)",59.900002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Holz (Parkett), 0.02000; Beton (Estrich), 0.06000; Stahlmatte, 0.00000; Folie, 0.00025; Mineralwolle, 0.00700; Schüttung, 0.02000; Holz, 0.03000; Holz, 0.01500; Holz (Tramdecke), b=0.08 h=0.15 l=9.00 20Stk. e=1.00; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Holz, 0.02; Estrich, 0.06; Stahl, 0.0; Diverse Kunststoffe, 0.00025; Mineralwolle, 0.007; Schüttung, 0.02; Holz, 0.03; Holz, 0.015; Holz, 0.0; Stroh, 0.005; Putz, 0.015)",101.320002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Ziegel (Klinker), 0.04; Beton (Estrich), 0.06; Stahlmatte, 0.000; Bitumen, 0.020; Schüttung, 0.060; Ziegel, 0.140; Stahl (Stahlträger), b=0.01 h=0.30 l=4.90 8Stk.)","(Ziegel, 0.04; Estrich, 0.06; Stahl, 0.0; Bitumen, 0.02; Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",32.400002
+Use Case 1_Auswertung,bis 1918,RG,FB,"(Asphalt, 0.020; Ziegel (Klinker), 0.04; Schüttung, 0.060; Ziegel, 0.140; Stahl (Stahlträger), b=0.01 h=0.30 l=4.62 8Stk.)","(Asphalt, 0.02; Ziegel, 0.04; Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",49.106202
+Use Case 1_Auswertung,bis 1918,KG,FB,"(Ziegel (Klinker), 0.25; Schüttung, 0.100; Stahl (Stahlträger), b=0.01 h=0.30 l=10.06 8Stk.)","(Ziegel, 0.25; Schüttung, 0.1; Stahl, 0.0)",57.380402
+Use Case 1_Auswertung,bis 1918,KG,FB,"(Ziegel (Klinker), 0.25; Schüttung, 0.100; Stahl (Stahlträger), b=0.01 h=0.30 l=4.80 4Stk.)","(Ziegel, 0.25; Schüttung, 0.1; Stahl, 0.0)",57.380402
+Use Case 1_Auswertung,bis 1918,DG,D,"(Ziegel, 0.00000; Holz (Ziegellatten), b=0.05 h=0.03 l=19.07 43Stk. e=0.15; Bitumen, 0.00000; Holz, 0.02500; Holz (Längsbalken), b=0.14 h=0.14 l=19.07 6Stk. e=1.07; Holz (Querbalken), b=0.15 h=0.12 l=12.86 23Stk. e=0.83)","(Ziegel, 0.0; Holz, 0.0; Bitumen, 0.0; Holz, 0.025; Holz, 0.0; Holz, 0.0)",224.040202
+Use Case 4_Auswertung_a,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.48; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.48; Putz, 0.025)",26.850002
+Use Case 4_Auswertung_a,bis 1918,DG,AW,"(Ziegel, 0.30000)","(Ziegel, 0.3)",59.220002
+Use Case 4_Auswertung_a,bis 1918,DG,AW,"(Ziegel, 0.31000)","(Ziegel, 0.31)",8.500002
+Use Case 4_Auswertung_a,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.54; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.54; Putz, 0.025)",128.264002
+Use Case 4_Auswertung_a,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.26; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.26; Putz, 0.025)",119.538002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",68.544002
+Use Case 4_Auswertung_a,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)",128.264002
+Use Case 4_Auswertung_a,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.71; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.71; Putz, 0.025)",116.814002
+Use Case 4_Auswertung_a,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)",39.846002
+Use Case 4_Auswertung_a,bis 1918,KG,AW,"(Ziegel, 0.80000)","(Ziegel, 0.8)",134.188002
+Use Case 4_Auswertung_a,bis 1918,KG,AW,"(Ziegel, 0.55000)","(Ziegel, 0.55)",72.364002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.26; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.26; Putz, 0.015)",179.496002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.16; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.16; Putz, 0.015)",38.390002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.42; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.42; Putz, 0.015)",133.373602
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.17; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.17; Putz, 0.015)",25.400002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.07; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.07; Putz, 0.015)",29.645002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)",36.770002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.32; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.32; Putz, 0.015)",37.245602
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.15; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.15; Putz, 0.015)",28.476002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.09; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.09; Putz, 0.015)",34.593002
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.22; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.22; Putz, 0.015)",27.720002
+Use Case 4_Auswertung_a,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)",98.784002
+Use Case 4_Auswertung_a,bis 1918,DG,IW,"(Ziegel, 0.53000)","(Ziegel, 0.53)",2.051182
+Use Case 4_Auswertung_a,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",68.544002
+Use Case 4_Auswertung_a,bis 1918,KG,IW,"(Ziegel, 0.65000)","(Ziegel, 0.65)",66.448002
+Use Case 4_Auswertung_a,bis 1918,KG,IW,"(Ziegel, 0.60000)","(Ziegel, 0.6)",35.076002
+Use Case 4_Auswertung_a,bis 1918,KG,IW,"(Ziegel, 0.30000)","(Ziegel, 0.3)",35.076002
+Use Case 4_Auswertung_a,bis 1918,RG,FB,"(Asphalt, 0.02500; Beton, 0.10000; Schüttung, 0.15000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Asphalt, 0.025; Beton, 0.1; Schüttung, 0.15; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",53.522502
+Use Case 4_Auswertung_a,bis 1918,RG,FB,"(Fliesen, 0.00000; Beton (Estrich), 0.05000; Schüttung, 0.15000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Fliesen, 0.0; Estrich, 0.05; Schüttung, 0.15; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",29.600002
+Use Case 4_Auswertung_a,bis 1918,RG,FB,"(PVC, 0.00300; Beton, 0.15000; Schüttung, 0.15000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(PVC, 0.003; Beton, 0.15; Schüttung, 0.15; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",24.700002
+Use Case 4_Auswertung_a,bis 1918,RG,FB,"(Asphalt, 0.02500; Beton, 0.15000; Schüttung, 0.15000; Holz (Dippelbaum), 0.15000; Putzträger (Stroh), 0.00500; Putz, 0.01500)","(Asphalt, 0.025; Beton, 0.15; Schüttung, 0.15; Holz, 0.15; Stroh, 0.005; Putz, 0.015)",50.600002
+Use Case 4_Auswertung_a,bis 1918,KG,FB,"(Beton, 0.050; Schüttung, 0.300; Ziegel, 0.600)","(Beton, 0.05; Schüttung, 0.3; Ziegel, 0.6)",223.770002
+Use Case 4_Auswertung_a,bis 1918,DG,D,"(Ziegel, 0.00000; Holz (Ziegellatten), b=0.05 h=0.03 l=23.30 20Stk. e=0.38; Holz (Längsbalken), b=0.23 h=0.16 l=23.30 2Stk. e=11.65; Holz (Querbalken), b=0.20 h=0.14 l=7.50 52Stk. e=0.29; Holz (Ausspreizung), b=0.14 h=0.18 l=4.00 6Stk. e=1.94)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",170.675002
+Use Case 4_Auswertung_a,bis 1918,DG,D,"(Ziegel, 0.00000; Holz (Ziegellatten), b=0.05 h=0.03 l=23.30 20Stk. e=0.38; Holz (Längsbalken), b=0.18 h=0.16 l=23.30 2Stk. e=11.65; Holz (Querbalken), b=0.18 h=0.20 l=12.00 6Stk. e=2.50; Holz (Ausspreizung), b=0.14 h=0.18 l=4.00 6Stk. e=1.94)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",170.675002
+2_Schwarzspanierstraße,bis 1918,DG,AW,"(Ziegel, 0.53000)","(Ziegel, 0.53)",86.735202
+2_Schwarzspanierstraße,bis 1918,DG,AW,"(Ziegel, 0.20000)","(Ziegel, 0.2)",60.427402
+2_Schwarzspanierstraße,bis 1918,DG,AW,"(Ziegel, 0.70000)","(Ziegel, 0.7)",521.025202
+2_Schwarzspanierstraße,bis 1918,DG,AW,"(Ziegel, 0.40000)","(Ziegel, 0.4)",761.543902
+2_Schwarzspanierstraße,bis 1918,DG,AW,"(Ziegel, 0.55000)","(Ziegel, 0.55)",421.676002
+2_Schwarzspanierstraße,bis 1918,KG,AW,"(Ziegel, 0.95000)","(Ziegel, 0.95)",102.840602
+2_Schwarzspanierstraße,bis 1918,KG,AW,"(Ziegel, 0.47000)","(Ziegel, 0.47)",123.981002
+2_Schwarzspanierstraße,bis 1918,KG,AW,"(Ziegel, 0.66000)","(Ziegel, 0.66)",81.014802
+2_Schwarzspanierstraße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",374.348402
+2_Schwarzspanierstraße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",74.572002
+2_Schwarzspanierstraße,bis 1918,KG,IW,"(Ziegel, 0.45000)","(Ziegel, 0.45)",63.080002
+2_Schwarzspanierstraße,bis 1918,KG,IW,"(Ziegel, 0.30000)","(Ziegel, 0.3)",100.840002
+2_Schwarzspanierstraße,bis 1918,KG,IW,"(Ziegel, 0.15000)","(Ziegel, 0.15)",108.100002
+2_Schwarzspanierstraße,bis 1918,KG,IW,"(Ziegel, 0.12000)","(Ziegel, 0.12)",59.600002
+2_Schwarzspanierstraße,bis 1918,DG,FB,"(Ziegel (Klinker), 0.04000; Schüttung (mineralisch), 0.12000; Holz, 0.010; Holz (Dippelbaum), 0.20000; Putzträger (Stroh), 0.000; Putz, 0.020)","(Ziegel, 0.04; Schüttung, 0.12; Holz, 0.01; Holz, 0.2; Stroh, 0.0; Putz, 0.02)",122.000002
+2_Schwarzspanierstraße,bis 1918,DG,FB,"(Holz, 0.02300; Holz (Staffel), 0.00000; Schüttung (mineralisch), 0.10000; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 42Stk. e=0.58; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Holz, 0.023; Holz, 0.0; Schüttung, 0.1; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",121.000002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Terrazzo, 0.030; Beton, 0.102; Ziegel (Platzldecke), 0.218; Putz, 0.015)","(Kunststein, 0.03; Beton, 0.102; Ziegel, 0.218; Putz, 0.015)",27.220002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Steinzeug, 0.030; Beton (Estrich), 0.04000; Schüttung (mineralisch), 0.08000; Beton, 0.077; Ziegel (Platzldecke), 0.163; Putz, 0.015)","(Steinzeug, 0.03; Estrich, 0.04; Schüttung, 0.08; Beton, 0.077; Ziegel, 0.163; Putz, 0.015)",7.960002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Fliesen, 0.008; Beton (Estrich), 0.04000; Schüttung (mineralisch), 0.08000; Ziegel (Platzldecke), 0.163; Beton, 0.077; Putz, 0.015)","(Fliesen, 0.008; Estrich, 0.04; Schüttung, 0.08; Ziegel, 0.163; Beton, 0.077; Putz, 0.015)",26.720002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Fliesen, 0.00800; Beton (Estrich), 0.04000; Schüttung (mineralisch), 0.08000; Stahl (IPE Träger), b=- l=9.00 8Stk. e=0.54; Putz, 0.01500)","(Fliesen, 0.008; Estrich, 0.04; Schüttung, 0.08; Stahl, 0.0; Putz, 0.015)",69.050002
+2_Schwarzspanierstraße,bis 1918,DG,FB,"(Holz, 0.02300; Schüttung (mineralisch), 0.10000; Holz (Staffel), 0.00000; Holz (Pressspanplatte), 0.02300; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 54Stk. e=0.45; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Holz, 0.023; Schüttung, 0.1; Holz, 0.0; Holz, 0.023; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",153.260002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Fliesen, 0.00500; Beton (Estrich), 0.04000; Bitumen, 0.00500; Schüttung (mineralisch), 0.10000; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 10Stk. e=0.50; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Fliesen, 0.005; Estrich, 0.04; Bitumen, 0.005; Schüttung, 0.1; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",27.990002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Holz, 0.02300; Holz (Staffel), 0.00000; Schüttung (mineralisch), 0.10000; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 87Stk. e=0.25; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Holz, 0.023; Holz, 0.0; Schüttung, 0.1; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",246.350002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Holz, 0.02300; Holz (Staffel), 0.00000; Schüttung (mineralisch), 0.10000; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 79Stk. e=0.26; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Holz, 0.023; Holz, 0.0; Schüttung, 0.1; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",225.120002
+2_Schwarzspanierstraße,bis 1918,RG,FB,"(Fliesen, 0.00500; Beton (Estrich), 0.04000; Bitumen, 0.00500; Schüttung (mineralisch), 0.10000; Holz, 0.02500; Holz, 0.01000; Holz (Tramdecke), b=0.14 h=0.22 l=5.00 16Stk. e=0.24; Putzträger (Stroh), 0.00000; Putz, 0.02000)","(Fliesen, 0.005; Estrich, 0.04; Bitumen, 0.005; Schüttung, 0.1; Holz, 0.025; Holz, 0.01; Holz, 0.0; Stroh, 0.0; Putz, 0.02)",44.350002
+2_Schwarzspanierstraße,bis 1918,KG,FB,"(Holz (Parkett), 0.02500; Holz (Staffel), 0.00000; Schüttung (mineralisch), 0.15000; Ziegel (Tonnengewölbe), 0.000)","(Holz, 0.025; Holz, 0.0; Schüttung, 0.15; Ziegel, 0.0)",261.460002
+2_Schwarzspanierstraße,bis 1918,KG,FB,"(Fliesen, 0.005; Beton (Estrich), 0.08000; Bitumen, 0.005; Ziegel (Tonnengewölbe), 0.000)","(Fliesen, 0.005; Estrich, 0.08; Bitumen, 0.005; Ziegel, 0.0)",27.700002
+2_Schwarzspanierstraße,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.03 h=0.06 l=23.80 18Stk. e=7.00; Bitumen, 0.00000; Holz (Sparren), b=0.15 h=0.12 l=5.50 18Stk. e=7.00; Holz (Pfette), b=0.20 h=0.20 l=16.30 5Stk. e=25.20)","(Ziegel, 0.0; Holz, 0.0; Bitumen, 0.0; Holz, 0.0; Holz, 0.0)",125.625002
+2_Schwarzspanierstraße,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.03 h=0.06 l=17.20 16Stk. e=5.00; Holz (Sparren), b=0.15 h=0.12 l=4.70 18Stk. e=4.44; Holz (Pfetten), b=0.20 h=0.20 l=17.20 2Stk. e=40.00)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",79.625002
+Use Case 3_Auswertung,bis 1918,DG,AW,"(Ziegel, 0.60000)","(Ziegel, 0.6)",150.400002
+Use Case 3_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.56; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.56; Putz, 0.025)",681.085802
+Use Case 3_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.61; Putz, 0.025)",1344.364002
+Use Case 3_Auswertung,bis 1918,RG,AW,"(STB, 0.20000)","(Beton, 0.2)",254.991002
+Use Case 3_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.66; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.66; Putz, 0.025)",1690.877002
+Use Case 3_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.81; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.81; Putz, 0.025)",823.633502
+Use Case 3_Auswertung,bis 1918,DG,IW,"(Holz, 0.02; Heraklith, 0.06; Putz, 0.02)","(Holz, 0.02; Heraklith, 0.06; Putz, 0.02)",31.880002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.00750; Stahl (Profil), b=0.06 h=0.06 l=2.15 51Stk. e=0.51; Rigips, 0.00750)","(Rigips, 0.0075; Stahl, 0.0; Rigips, 0.0075)",55.210002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.00750; Stahl (Profil), b=0.06 h=0.06 l=2.15 29Stk. e=0.51; Rigips, 0.00750; Fliesen, 0.03000)","(Rigips, 0.0075; Stahl, 0.0; Rigips, 0.0075; Fliesen, 0.03)",31.650002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=2.50 4Stk. e=0.63; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",130.000002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=-; Rigips, 0.01500; Fliesen, 0.03000)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015; Fliesen, 0.03)",215.800002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=2.50 2Stk. e=0.79; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",79.300002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=2.50 8Stk. e=0.63; Rigips, 0.01500; Fliesen, 0.03000)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015; Fliesen, 0.03)",253.200002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.57; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.57; Putz, 0.015)",181.240002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",37.000002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.14; Putz, 0.015)",492.490002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Ziegel, 0.10000)","(Ziegel, 0.1)",15.000002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",702.780002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.1; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.1; Putz, 0.015)",407.760002
+Use Case 3_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.60000)","(Ziegel, 0.6)",1.500002
+Use Case 3_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.65000)","(Ziegel, 0.65)",1.147502
+Use Case 3_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.50000)","(Ziegel, 0.5)",1.770002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.67; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.67; Putz, 0.015)",1.960002
+Use Case 3_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.82; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.82; Putz, 0.015)",359.238002
+Use Case 3_Auswertung,bis 1918,DG,FB,"(Ziegel (Klinker), 0.00000; Schüttung, 0.060; Ziegel, 0.140; Stahl (Platzl), b=- l=4.11 2Stk. e=2.06)","(Ziegel, 0.0; Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",58.405312
+Use Case 3_Auswertung,bis 1918,DG,FB,"(Linoleum, 0.000; Beton (Estrich), 0.06000; Ziegel (Klinker), 0.00000; Schüttung, 0.060; Ziegel, 0.140; Schüttung, 0.140; Stahl (Platzl), b=- l=19.89 11Stk. e=1.81)","(Linoleum, 0.0; Estrich, 0.06; Ziegel, 0.0; Schüttung, 0.06; Ziegel, 0.14; Schüttung, 0.14; Stahl, 0.0)",282.394692
+Use Case 3_Auswertung,bis 1918,DG,FB,"(Kautschuk, 0.00400; Beton (Estrich), 0.06000; STB, 0.08000; STB (Unterzug), b=0.20 h=0.30 l=8.70 40Stk. e=0.22)","(Kautschuk, 0.004; Estrich, 0.06; Beton, 0.08; Beton, 0.0)",565.500002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.000; Kautschuk, 0.004; Beton (Estrich), 0.06000; Schüttung, 0.060; Ziegel, 0.140; Stahl (Platzl), b=- l=6.31 3Stk. e=2.10)","(Fliesen, 0.0; Kautschuk, 0.004; Estrich, 0.06; Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",89.650002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.004; Beton (Estrich), 0.06000; Schüttung, 0.060; Ziegel, 0.140; Stahl (Platzl), b=- l=23.69 20Stk. e=2.37)","(Kautschuk, 0.004; Estrich, 0.06; Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",336.350002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.00400; Beton (Estrich), 0.06000; STB, 0.08000; STB (Unterzug), b=0.30 h=0.30 l=2.51 12Stk. e=0.21)","(Kautschuk, 0.004; Estrich, 0.06; Beton, 0.08; Beton, 0.0)",163.070002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Naturstein, 0.02000; Kautschuk, 0.00400; Beton (Estrich), 0.06000; STB, 0.08000; STB (Unterzug), b=0.30 h=0.30 l=4.85 22Stk. e=0.22)","(Naturstein, 0.02; Kautschuk, 0.004; Estrich, 0.06; Beton, 0.08; Beton, 0.0)",315.460002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.00000; Kautschuk, 0.00400; Beton (Estrich), 0.06000; STB, 0.08000; STB (Unterzug), b=0.30 h=0.30 l=1.34 6Stk. e=0.22)","(Fliesen, 0.0; Kautschuk, 0.004; Estrich, 0.06; Beton, 0.08; Beton, 0.0)",86.970002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.004; Beton (Estrich), 0.06000; Schüttung, 0.150; Ziegel, 0.140; Stahl (Platzl), b=- l=17.73 8Stk. e=2.22)","(Kautschuk, 0.004; Estrich, 0.06; Schüttung, 0.15; Ziegel, 0.14; Stahl, 0.0)",251.700002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.004; Beton (Estrich), 0.06000; Schüttung, 0.150; Ziegel, 0.140; Stahl (Platzl), b=- l=12.27 5Stk. e=2.45)","(Kautschuk, 0.004; Estrich, 0.06; Schüttung, 0.15; Ziegel, 0.14; Stahl, 0.0)",174.300002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Beton (Estrich), 0.05000; Beton, 0.100; Schüttung, 0.200; Ziegel, 0.140; Stahl (Platzl), b=- l=30.00 13Stk. e=2.31)","(Estrich, 0.05; Beton, 0.1; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",426.000002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.000; Beton (Estrich), 0.05000; Beton, 0.100; Schüttung, 0.200; Ziegel, 0.140; Stahl (Platzl), b=- l=31.00 20Stk. e=1.55)","(Fliesen, 0.0; Estrich, 0.05; Beton, 0.1; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",337.900002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.000; Kautschuk, 0.004; Beton (Estrich), 0.05000; Beton, 0.100; Schüttung, 0.200; Ziegel, 0.140; Stahl (Platzl), b=- l=17.95 12Stk. e=1.50)","(Fliesen, 0.0; Kautschuk, 0.004; Estrich, 0.05; Beton, 0.1; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",195.700002
+Use Case 3_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.004; Beton (Estrich), 0.05000; Beton, 0.100; Schüttung, 0.200; Ziegel, 0.140; Stahl (Platzl), b=- l=13.05 8Stk. e=1.63)","(Kautschuk, 0.004; Estrich, 0.05; Beton, 0.1; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",142.200002
+Use Case 3_Auswertung,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Sparren), b=0.15 h=0.14 l=26.50 31Stk. e=0.74; Holz (Pfette), b=0.14 h=0.18 l=23.00 4Stk. e=2.00; Holz (Querbalken), b=0.16 h=0.10 l=8.00 50Stk. e=0.46)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",368.000002
+Use Case 3_Auswertung,bis 1918,DG,D,"(Beton (Platte), 0.04000; Bitumen, 0.00600; Schaumglas, 0.05000; Bitumen, 0.00500; Holz, 0.02000; Stahl, 0.00075)","(Beton, 0.04; Bitumen, 0.006; Glas, 0.05; Bitumen, 0.005; Holz, 0.02; Stahl, 0.00075)",126.000002
+Use Case 8_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.84; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.84; Putz, 0.025)",303.705002
+Use Case 8_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.64; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.64; Putz, 0.025)",740.142002
+Use Case 8_Auswertung,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.51; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.51; Putz, 0.025)",389.996502
+Use Case 8_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.51; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.51; Putz, 0.025)",134.058002
+Use Case 8_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.66; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.66; Putz, 0.025)",1.960002
+Use Case 8_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.84; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.84; Putz, 0.025)",270.162002
+Use Case 8_Auswertung,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.64; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.64; Putz, 0.025)",639.526302
+Use Case 8_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.96; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.96; Putz, 0.025)",153.735002
+Use Case 8_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.71; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.71; Putz, 0.025)",321.459802
+Use Case 8_Auswertung,bis 1918,KG,AW,"(Putz, 0.015; Ziegel, 0.86; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.86; Putz, 0.025)",145.635002
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.160; Beton, 0.150)","(Ziegel, 0.16; Beton, 0.15)",68.766002
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Beton, 0.15000)","(Beton, 0.15)",47.414002
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.16000)","(Ziegel, 0.16)",35.980002
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Ziegel, 0.30000)","(Ziegel, 0.3)",170.993582
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Putz, 0.015; Ziegel, 0.28; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.28; Putz, 0.015)",19.800002
+Use Case 8_Auswertung,bis 1918,DG,IW,"(Beton, 0.17000)","(Beton, 0.17)",9.744002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.8; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.8; Putz, 0.015)",388.868002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",73.933002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.11; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.11; Putz, 0.015)",60.660002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.1; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.1; Putz, 0.015)",120.250002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.055; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.055; Putz, 0.015)",201.605002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.1; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.1; Putz, 0.015)",347.572002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.47; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.47; Putz, 0.015)",506.400002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.14; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.14; Putz, 0.015)",27.400002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Beton, 0.14000)","(Beton, 0.14)",114.060002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=5.30 40Stk. e=0.60; Putz, 0.015; Ziegel, 0.1; Putz, 0.015)","(Fliesen, 0.005; Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Putz, 0.015; Ziegel, 0.1; Putz, 0.015)",105.012002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=5.30 40Stk. e=0.60; Putz, 0.015; Ziegel, 0.07; Putz, 0.015)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Putz, 0.015; Ziegel, 0.07; Putz, 0.015)",72.055002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Rigips, 0.06000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=5.30 40Stk. e=0.60; Putz, 0.015; Ziegel, 0.8; Putz, 0.015)","(Rigips, 0.06; Stahl, 0.0; Mineralwolle, 0.0; Putz, 0.015; Ziegel, 0.8; Putz, 0.015)",46.506002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Fliesen, 0.005; Rigips, 0.06000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=5.30 40Stk. e=0.60; Putz, 0.015; Ziegel, 0.8; Putz, 0.015)","(Fliesen, 0.005; Rigips, 0.06; Stahl, 0.0; Mineralwolle, 0.0; Putz, 0.015; Ziegel, 0.8; Putz, 0.015)",28.380002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=5.30 40Stk. e=0.60; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03; Fliesen, 0.005)",60.820002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.32; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.32; Putz, 0.015)",38.863002
+Use Case 8_Auswertung,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.07; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.07; Putz, 0.015)",71.232002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Rigips, 0.01500; Mineralwolle, 0.03; Rigips, 0.01500)","(Rigips, 0.015; Mineralwolle, 0.03; Rigips, 0.015)",115.950002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.92; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.92; Putz, 0.015)",164.501002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.52; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.52; Putz, 0.015)",58.925002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.72; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.72; Putz, 0.015)",179.100002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.47; Putz, 0.015)","(Fliesen, 0.005; Putz, 0.015; Ziegel, 0.47; Putz, 0.015)",147.275002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Putz, 0.015; Ziegel, 0.17; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.17; Putz, 0.015)",149.795002
+Use Case 8_Auswertung,bis 1918,KG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.06 h=0.06 l=3.75 56Stk. e=0.60; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",115.950002
+Use Case 8_Auswertung,bis 1918,DG,FB,"(Ziegel (Klinker), 0.14000; Schüttung, 0.040; Holz, 0.025; Putzträger (Stroh), 0.005; Putz, 0.015)","(Ziegel, 0.14; Schüttung, 0.04; Holz, 0.025; Stroh, 0.005; Putz, 0.015)",13.520002
+Use Case 8_Auswertung,bis 1918,DG,FB,"(Ziegel (Klinker), 0.14000; Schüttung, 0.130; Ziegel, 0.140; Stahl (Platzl), b=- l=8.40 5Stk. e=6.92)","(Ziegel, 0.14; Schüttung, 0.13; Ziegel, 0.14; Stahl, 0.0)",155.400002
+Use Case 8_Auswertung,bis 1918,DG,FB,"(STB, 0.04000; Stahl (Stahlträger), b=- l=9.80 29Stk. e=1.73; STB, 0.08000)","(Beton, 0.04; Stahl, 0.0; Beton, 0.08)",491.078002
+Use Case 8_Auswertung,bis 1918,DG,FB,"(Schüttung, 0.060; Ziegel, 0.140; Stahl (Platzl), b=- l=8.50 8Stk. e=1.06)","(Schüttung, 0.06; Ziegel, 0.14; Stahl, 0.0)",88.400002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.005; Fliesenkleber, 0.005; Beton (Estrich), 0.03500; Beton, 0.080; Schüttung, 0.200; Ziegel, 0.140; Stahl (IPE 200), b=- l=21.24 2Stk. e=10.62)","(Fliesen, 0.005; Fliesenkleber, 0.005; Estrich, 0.035; Beton, 0.08; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",46.250002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.005; Fliesenkleber, 0.005; Beton (Estrich), 0.03500; Beton, 0.080; Schüttung, 0.200; Ziegel, 0.140; Stahl (IPE 200), b=- l=21.24 1Stk. e=21.24)","(Fliesen, 0.005; Fliesenkleber, 0.005; Estrich, 0.035; Beton, 0.08; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",23.450002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(PVC, 0.003; Beton (Estrich), 0.03500; Beton, 0.080; Schüttung, 0.120; Schüttung, 0.200; Ziegel, 0.140; Stahl (IPE 200), b=- l=21.24 9Stk. e=2.36)","(PVC, 0.003; Estrich, 0.035; Beton, 0.08; Schüttung, 0.12; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",261.300002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(PVC, 0.003; Beton (Estrich), 0.03500; Beton, 0.080; Schüttung, 0.120; Schüttung, 0.200; Ziegel, 0.140; Stahl (IPE 200), b=- l=21.24 10Stk. e=2.12)","(PVC, 0.003; Estrich, 0.035; Beton, 0.08; Schüttung, 0.12; Schüttung, 0.2; Ziegel, 0.14; Stahl, 0.0)",274.830002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Holz (Parkett), 0.02500; Holz, 0.030; Schüttung, 0.300; Ziegel, 0.140; Stahl (IPE 200), b=- l=8.00 5Stk. e=1.60)","(Holz, 0.025; Holz, 0.03; Schüttung, 0.3; Ziegel, 0.14; Stahl, 0.0)",84.200002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.00300; Beton (Estrich), 0.10000; Schüttung, 0.12000)","(Kautschuk, 0.003; Estrich, 0.1; Schüttung, 0.12)",280.400002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Kautschuk, 0.00300; Beton (Estrich), 0.10000; Styropor, 0.10000; Schüttung, 0.12000)","(Kautschuk, 0.003; Estrich, 0.1; Styropor, 0.1; Schüttung, 0.12)",109.500002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(PVC, 0.00300; Beton (Estrich), 0.04000; Styropor, 0.10000; Schüttung, 0.12000; Beton, 0.09000)","(PVC, 0.003; Estrich, 0.04; Styropor, 0.1; Schüttung, 0.12; Beton, 0.09)",175.400002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Naturstein, 0.02000; Beton (Estrich), 0.07000; Schüttung, 0.06000; Beton, 0.12000)","(Naturstein, 0.02; Estrich, 0.07; Schüttung, 0.06; Beton, 0.12)",72.000002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Fliesen, 0.00500; Fliesenkleber, 0.00500; Beton (Estrich), 0.07000; Styropor, 0.10000; Schüttung, 0.12000; Beton, 0.08000)","(Fliesen, 0.005; Fliesenkleber, 0.005; Estrich, 0.07; Styropor, 0.1; Schüttung, 0.12; Beton, 0.08)",62.700002
+Use Case 8_Auswertung,bis 1918,KG,FB,"(PVC, 0.003; Beton (Estrich), 0.10000; Ziegel, 0.140; Stahl (Platzl), b=- l=26.00 14Stk. e=0.80)","(PVC, 0.003; Estrich, 0.1; Ziegel, 0.14; Stahl, 0.0)",291.750002
+Use Case 8_Auswertung,bis 1918,KG,FB,"(Kautschuk, 0.003; Beton (Estrich), 0.10000; Ziegel, 0.140; Stahl (Platzl), b=- l=15.00 14Stk. e=0.83)","(Kautschuk, 0.003; Estrich, 0.1; Ziegel, 0.14; Stahl, 0.0)",173.600002
+Use Case 8_Auswertung,bis 1918,KG,FB,"(Beton (Estrich), 0.10000; Beton, 0.030; Ziegel, 0.140; Stahl (Platzl), b=- l=8.00 14Stk. e=0.86)","(Estrich, 0.1; Beton, 0.03; Ziegel, 0.14; Stahl, 0.0)",96.500002
+Use Case 8_Auswertung,bis 1918,KG,FB,"(Fliesen, 0.005; Fliesenkleber, 0.005; Beton (Estrich), 0.10000; Ziegel, 0.140; Stahl (Platzl), b=- l=8.00 14Stk. e=0.79)","(Fliesen, 0.005; Fliesenkleber, 0.005; Estrich, 0.1; Ziegel, 0.14; Stahl, 0.0)",88.300002
+Use Case 8_Auswertung,bis 1918,KG,FB,"(Beton (Estrich), 0.10000; Ziegel, 0.140; Stahl (Platzl), b=- l=3.00 14Stk. e=0.80; Heraklith, 0.020)","(Estrich, 0.1; Ziegel, 0.14; Stahl, 0.0; Heraklith, 0.02)",33.500002
+Use Case 8_Auswertung,bis 1918,DG,FB,"(Ziegel (Klinker), 0.14; Schüttung, 0.040; STB, 0.230; STB, 0.260)","(Ziegel, 0.14; Schüttung, 0.04; Beton, 0.23; Beton, 0.26)",56.425002
+Use Case 8_Auswertung,bis 1918,RG,FB,"(Terrazzo, 0.020; Beton (Estrich), 0.035; Schüttung, 0.120; Beton, 0.080; Schüttung, 0.287; Ziegel, 0.134; Stahl (IPE 200), b=- l=8.00 5Stk. e=1.60)","(Kunststein, 0.02; Estrich, 0.035; Schüttung, 0.12; Beton, 0.08; Schüttung, 0.287; Ziegel, 0.134; Stahl, 0.0)",82.000002
+Use Case 8_Auswertung,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.05 h=0.03 l=51.00 80Stk. e=0.10; Holz (Sparren), b=0.16 h=0.13 l=16.00 55Stk. e=0.93; Holz (Pfetten), b=0.20 h=0.18 l=51.00 4Stk. e=2.00; Holz (Aussteifung), b=0.16 h=0.18 l=20.00 12Stk. e=0.67; Holz (Querpfetten), b=0.18 h=0.23 l=12.60 5Stk. e=10.20)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",816.000002
+Use Case 8_Auswertung,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.05 h=0.03 l=9.90 96Stk. e=0.05; Holz (Sparren), b=0.16 h=0.13 l=9.60 20Stk. e=0.50; Holz (Pfetten), b=0.20 h=0.18 l=9.90 8Stk. e=0.60; Holz (Aussteifung), b=0.16 h=0.18 l=13.00 4Stk. e=1.20; Holz (Querpfetten), b=0.18 h=0.23 l=12.60 2Stk. e=4.95)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",190.080002
+1_Linzer Straße,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.48; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.48; Putz, 0.025)",160.207402
+1_Linzer Straße,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.26; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.26; Putz, 0.025)",379.255002
+1_Linzer Straße,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)",276.811002
+1_Linzer Straße,bis 1918,DG,AW,"(Putz, 0.015; Ziegel, 0.56; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.56; Putz, 0.025)",103.368002
+1_Linzer Straße,bis 1918,KG,AW,"(Ziegel, 0.60000)","(Ziegel, 0.6)",154.358102
+1_Linzer Straße,bis 1918,KG,AW,"(Ziegel, 0.45000)","(Ziegel, 0.45)",84.348002
+1_Linzer Straße,bis 1918,KG,IW,"(Ziegel, 0.60000)","(Ziegel, 0.6)",37.367102
+1_Linzer Straße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",364.633402
+1_Linzer Straße,bis 1918,RG,IW,"(Fliesen, 0.004; Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Fliesen, 0.004; Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",9.715002
+1_Linzer Straße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.27; Putz, 0.015)",74.572002
+1_Linzer Straße,bis 1918,KG,IW,"(Ziegel, 0.45000)","(Ziegel, 0.45)",63.080002
+1_Linzer Straße,bis 1918,KG,IW,"(Ziegel, 0.30000)","(Ziegel, 0.3)",100.840002
+1_Linzer Straße,bis 1918,KG,IW,"(Ziegel, 0.15000)","(Ziegel, 0.15)",108.100002
+1_Linzer Straße,bis 1918,KG,IW,"(Ziegel, 0.12000)","(Ziegel, 0.12)",59.600002
+1_Linzer Straße,bis 1918,DG,IW,"(Ziegel, 0.50000)","(Ziegel, 0.5)",3.857502
+1_Linzer Straße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.57; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.57; Putz, 0.015)",98.769002
+1_Linzer Straße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.57; Putz, 0.015; Stahl Verkleidung, 0.003)","(Putz, 0.015; Ziegel, 0.57; Putz, 0.015; Stahl Verkleidung, 0.003)",34.280002
+1_Linzer Straße,bis 1918,RG,IW,"(Putz, 0.015; Ziegel, 0.57; Putz, 0.015; Naturstein, 0.030)","(Putz, 0.015; Ziegel, 0.57; Putz, 0.015; Naturstein, 0.03)",14.180002
+1_Linzer Straße,bis 1918,DG,FB,"(Ziegel (Klinker), 0.05000; Schüttung, 0.100; Holz (Dippelbaum), 0.20000; Putzträger (Stroh), 0.000; Putz, 0.015)","(Ziegel, 0.05; Schüttung, 0.1; Holz, 0.2; Stroh, 0.0; Putz, 0.015)",220.810002
+1_Linzer Straße,bis 1918,RG,FB,"(Holz (Parkett), 0.02000; Holz, 0.03000; Holz (Lattung), b=0.06 h=0.04 l=10.00 26Stk. e=0.48; Schüttung, 0.05000; Holz, 0.02500; Holz (Tramdecke), b=0.15 h=0.22 l=10.40 19Stk. e=0.66; Holz, 0.02000; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Holz, 0.02; Holz, 0.03; Holz, 0.0; Schüttung, 0.05; Holz, 0.025; Holz, 0.0; Holz, 0.02; Stroh, 0.0; Putz, 0.015)",129.710002
+1_Linzer Straße,bis 1918,RG,FB,"(Laminat, 0.00000; Folie, 0.00300; Holz, 0.03000; Holz (Lattung), b=0.06 h=0.04 l=5.00 7Stk. e=0.73; Schüttung, 0.05000; Holz, 0.02500; Holz, 0.02000; Holz (Tramdecke), b=0.15 h=0.22 l=10.40 6Stk. e=0.70; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Laminat, 0.0; Diverse Kunststoffe, 0.003; Holz, 0.03; Holz, 0.0; Schüttung, 0.05; Holz, 0.025; Holz, 0.02; Holz, 0.0; Stroh, 0.0; Putz, 0.015)",43.600002
+1_Linzer Straße,bis 1918,RG,FB,"(Fliesen, 0.01500; Beton (Estrich), 0.05000; Folie, 0.00000; Holz, 0.03000; Holz (Tramdecke), b=0.15 h=0.22 l=5.10 14Stk. e=0.67; Holz (Lattung), b=0.06 h=0.04 l=5.00 7Stk. e=0.73; Holz, 0.02000; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Fliesen, 0.015; Estrich, 0.05; Diverse Kunststoffe, 0.0; Holz, 0.03; Holz, 0.0; Holz, 0.0; Holz, 0.02; Stroh, 0.0; Putz, 0.015)",47.500002
+1_Linzer Straße,bis 1918,RG,FB,"(Holz, 0.03000; Holz (Lattung), b=0.06 h=0.04 l=10.00 26Stk. e=0.64; Schüttung, 0.05000; Holz, 0.02500; Holz (Tramdecke), b=0.15 h=0.22 l=10.40 25Stk. e=0.67; Holz, 0.02000; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Holz, 0.03; Holz, 0.0; Schüttung, 0.05; Holz, 0.025; Holz, 0.0; Holz, 0.02; Stroh, 0.0; Putz, 0.015)",173.310002
+1_Linzer Straße,bis 1918,RG,FB,"(Fliesen, 0.01500; Beton (Estrich), 0.06000; Folie, 0.00000; Holz, 0.03000; Holz, 0.02000; Holz (Tramdecke), b=0.15 h=0.22 l=5.10 9Stk. e=0.67; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Fliesen, 0.015; Estrich, 0.06; Diverse Kunststoffe, 0.0; Holz, 0.03; Holz, 0.02; Holz, 0.0; Stroh, 0.0; Putz, 0.015)",18.507502
+1_Linzer Straße,bis 1918,RG,FB,"(Fliesen, 0.05000; Beton (Estrich), 0.08000; Folie, 0.00000; Holz, 0.03000; Holz, 0.02000; Holz (Tramdecke), b=0.15 h=0.22 l=5.10 5Stk. e=0.67; Putzträger (Stroh), 0.00000; Putz, 0.01500)","(Fliesen, 0.05; Estrich, 0.08; Diverse Kunststoffe, 0.0; Holz, 0.03; Holz, 0.02; Holz, 0.0; Stroh, 0.0; Putz, 0.015)",47.500002
+1_Linzer Straße,bis 1918,KG,FB,"(Terrazzo, 0.060; Folie, 0.000; Schüttung, 0.060; Beton, 0.064; Ziegel (Platzldecke), 0.136; Stahl (IPE Träger), b=- l=4.90 5Stk. e=1.90)","(Kunststein, 0.06; Diverse Kunststoffe, 0.0; Schüttung, 0.06; Beton, 0.064; Ziegel, 0.136; Stahl, 0.0)",49.210002
+1_Linzer Straße,bis 1918,KG,FB,"(PVC (Belag), 0.00300; Beton (Estrich), 0.06000; Folie, 0.000; Schüttung, 0.060; Beton, 0.064; Ziegel (Platzldecke), 0.136; Stahl (IPE Träger), b=- l=10.70 6Stk. e=1.20)","(PVC, 0.003; Estrich, 0.06; Diverse Kunststoffe, 0.0; Schüttung, 0.06; Beton, 0.064; Ziegel, 0.136; Stahl, 0.0)",76.900002
+1_Linzer Straße,bis 1918,KG,FB,"(Beton (Platte), 0.05000; Beton (Estrich), 0.06000; Folie, 0.000; Schüttung, 0.060; Ziegel (Platzldecke), 0.136; Beton, 0.064; Stahl (IPE Träger), b=- l=10.70 2Stk. e=1.50)","(Beton, 0.05; Estrich, 0.06; Diverse Kunststoffe, 0.0; Schüttung, 0.06; Ziegel, 0.136; Beton, 0.064; Stahl, 0.0)",32.100002
+1_Linzer Straße,bis 1918,KG,FB,"(Fliesen, 0.002; Beton (Estrich), 0.06000; Folie, 0.000; Schüttung, 0.060; Ziegel (Platzldecke), 0.136; Beton, 0.064; Stahl (IPE Träger), b=- l=10.70 1Stk. e=0.96)","(Fliesen, 0.002; Estrich, 0.06; Diverse Kunststoffe, 0.0; Schüttung, 0.06; Ziegel, 0.136; Beton, 0.064; Stahl, 0.0)",10.300002
+1_Linzer Straße,bis 1918,KG,FB,"(Holz, 0.025; Holz (Lattung), b=0.06 h=0.04 l=5.00 5Stk. e=3.50; Schüttung, 0.100; Beton, 0.064; Ziegel (Platzldecke), 0.136; Stahl (IPE Träger), b=- l=10.70 5Stk. e=1.27)","(Holz, 0.025; Holz, 0.0; Schüttung, 0.1; Beton, 0.064; Ziegel, 0.136; Stahl, 0.0)",39.555002
+1_Linzer Straße,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.06 h=0.03 l=18.00 44Stk. e=0.14; Bitumen, 0.00030; Holz (Sparren), b=0.10 h=0.16 l=6.20 40Stk. e=0.45; Holz (Pfetten), b=0.15 h=0.15 l=18.00 6Stk. e=1.05)","(Ziegel, 0.0; Holz, 0.0; Bitumen, 0.0003; Holz, 0.0; Holz, 0.0)",113.400002
+1_Linzer Straße,bis 1918,DG,D,"(Ziegel (Dachziegel), 0.00000; Holz (Latten), b=0.06 h=0.03 l=15.00 18Stk. e=0.33; Holz (Sparren), b=0.14 h=0.15 l=6.50 15Stk. e=0.99; Holz (Pfetten), b=0.15 h=0.15 l=15.00 4Stk. e=1.50)","(Ziegel, 0.0; Holz, 0.0; Holz, 0.0; Holz, 0.0)",78.540002
+Use Case 4_Auswertung_b,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.41; Putz, 0.025)",170.820002
+Use Case 4_Auswertung_b,bis 1918,RG,AW,"(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)","(Putz, 0.015; Ziegel, 0.31; Putz, 0.025)",59.880002
+Use Case 4_Auswertung_b,bis 1918,RG,FB,"(Asphalt, 0.03000; Beton, 0.10000; Schüttung, 0.20000)","(Asphalt, 0.03; Beton, 0.1; Schüttung, 0.2)",189.800002
+Use Case 4_Auswertung_b,bis 1918,DG,D,"(Stahl, 0.00100; Bitumen, 0.00200; Beton, 0.01000; Beton, 0.03500)","(Stahl, 0.001; Bitumen, 0.002; Beton, 0.01; Beton, 0.035)",181.560502
+Use Case 9_Auswertung,1919-1944,DG,AW,"(Rigips, 0.01500; Mineralwolle, 0.1; Ziegel, 0.245; Styropor, 0.04; Putz, 0.025)","(Rigips, 0.015; Mineralwolle, 0.1; Ziegel, 0.245; Styropor, 0.04; Putz, 0.025)",7.080002
+Use Case 9_Auswertung,1919-1944,DG,AW,"(Rigips, 0.01500; Mineralwolle, 0.1; Styropor, 0.04; Holz, 0.02)","(Rigips, 0.015; Mineralwolle, 0.1; Styropor, 0.04; Holz, 0.02)",2.100002
+Use Case 9_Auswertung,1919-1944,RG,AW,"(Putz, 0.01; Ziegel, 0.335; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.335; Putz, 0.015)",89.450002
+Use Case 9_Auswertung,1919-1944,KG,AW,"(Putz, 0.01; Ziegel, 0.425; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.425; Putz, 0.015)",93.010002
+Use Case 9_Auswertung,1919-1944,KG,AW,"(Putz, 0.01; Ziegel, 0.275; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.275; Putz, 0.015)",4.450002
+Use Case 9_Auswertung,1919-1944,DG,IW,"(Rigips, 0.01500; Mineralwolle, 0.05; Rigips, 0.01500)","(Rigips, 0.015; Mineralwolle, 0.05; Rigips, 0.015)",6.104002
+Use Case 9_Auswertung,1919-1944,DG,IW,"(Rigips, 0.01200; Mineralwolle, 0.05; Rigips, 0.01200)","(Rigips, 0.012; Mineralwolle, 0.05; Rigips, 0.012)",9.720002
+Use Case 9_Auswertung,1919-1944,DG,IW,"(Putz, 0.01; Ziegel, 0.43; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.43; Putz, 0.01)",0.342172
+Use Case 9_Auswertung,1919-1944,RG,IW,"(Putz, 0.01; Ziegel, 0.28; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.28; Putz, 0.01)",9.750002
+Use Case 9_Auswertung,1919-1944,RG,IW,"(Putz, 0.01; Ziegel, 0.06; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.06; Putz, 0.01)",25.250002
+Use Case 9_Auswertung,1919-1944,RG,IW,"(Fliesen, 0.00500; Rigips, 0.01500; Mineralwolle, 0.03; Holz, 0.5)","(Fliesen, 0.005; Rigips, 0.015; Mineralwolle, 0.03; Holz, 0.5)",17.755002
+Use Case 9_Auswertung,1919-1944,KG,IW,"(Putz, 0.01; Ziegel, 0.1; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.1; Putz, 0.01)",6.855002
+Use Case 9_Auswertung,1919-1944,KG,IW,"(Putz, 0.01; Ziegel, 0.43; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.43; Putz, 0.01)",10.190002
+Use Case 9_Auswertung,1919-1944,DG,FB,"(Teppich, 0.00700; Holz (Sperrholz), 0.02500; Holz, 0.02500; Styropor, 0.03500; Folie, 0.00005; Mineralwolle, 0.07000; Schüttung, 0.04000; Beton (Blähbeton), 0.05000; Bitumen, 0.00400; Holz (Holztram), b=0.10 h=0.10 l=8.40 12Stk. e=0.75; Putzträger (Stroh), 0.00000; Putz, 0.00500)","(Teppich, 0.007; Holz, 0.025; Holz, 0.025; Styropor, 0.035; Diverse Kunststoffe, 5e-05; Mineralwolle, 0.07; Schüttung, 0.04; Blähbeton, 0.05; Bitumen, 0.004; Holz, 0.0; Stroh, 0.0; Putz, 0.005)",47.980002
+Use Case 9_Auswertung,1919-1944,KG,FB,"(Holz (Parkett), 0.01500; Holz, 0.030; Schüttung, 0.040; Ziegel (Platzldecke), 0.07000; Stahl (IPE 140), b=- l=9.00 2Stk. e=1.00)","(Holz, 0.015; Holz, 0.03; Schüttung, 0.04; Ziegel, 0.07; Stahl, 0.0)",15.200002
+Use Case 9_Auswertung,1919-1944,KG,FB,"(Fliesen, 0.005; Beton (Estrich), 0.07000; Schüttung, 0.040; Ziegel (Platzldecke), 0.07000; Stahl (IPE 140), b=- l=9.00 1Stk. e=1.00)","(Fliesen, 0.005; Estrich, 0.07; Schüttung, 0.04; Ziegel, 0.07; Stahl, 0.0)",7.677502
+Use Case 9_Auswertung,1919-1944,KG,FB,"(Laminat, 0.008; Holz (Sperrholz), 0.02; Styropor, 0.003; Holz, 0.029; Schüttung, 0.039; Ziegel (Platzldecke), 0.068; Stahl (IPE 140), b=- l=9.00 6Stk. e=1.00)","(Laminat, 0.008; Holz, 0.02; Styropor, 0.003; Holz, 0.029; Schüttung, 0.039; Ziegel, 0.068; Stahl, 0.0)",33.780002
+Use Case 9_Auswertung,1919-1944,DG,D,"(Ziegel (Dachziegel), 0.00500; Holz (Latten), b=0.03 h=0.05 l=9.00 22Stk. e=0.22; Bitumen, 0.00200; Holz, 0.02500; Holz (Sparren), b=0.10 h=0.10 l=9.80 10Stk. e=0.95; Mineralwolle, 0.10000; Styropor, 0.04000; Bitumen, 0.00005; Rigips, 0.01000)","(Ziegel, 0.005; Holz, 0.0; Bitumen, 0.002; Holz, 0.025; Holz, 0.0; Mineralwolle, 0.1; Styropor, 0.04; Bitumen, 5e-05; Rigips, 0.01)",45.710002
+Use Case 9_Auswertung,1919-1944,DG,D,"(Ziegel (Dachziegel), 0.00500; Bitumen, 0.00200; Holz, 0.02500; Holz (Sparren), b=0.08 h=0.05 l=9.80 10Stk. e=0.73)","(Ziegel, 0.005; Bitumen, 0.002; Holz, 0.025; Holz, 0.0)",30.660002
+Use Case 9_Auswertung,1919-1944,DG,D,"(Ziegel (Dachziegel), 0.00500; Bitumen, 0.00200; Holz, 0.02500; Holz (Sparren), b=0.10 h=0.10 l=8.40 5Stk. e=1.43; Mineralwolle, 0.10000; Styropor, 0.04000; Bitumen, 0.00005; Rigips, 0.01000)","(Ziegel, 0.005; Bitumen, 0.002; Holz, 0.025; Holz, 0.0; Mineralwolle, 0.1; Styropor, 0.04; Bitumen, 5e-05; Rigips, 0.01)",33.712502
+Use Case 9_Auswertung,1919-1944,DG,D,"(Ziegel (Dachziegel), 0.00500; Holz (Latten), b=0.03 h=0.05 l=4.00 10Stk. e=0.42; Bitumen, 0.00200; Holz, 0.02500; Holz (Sparren), b=0.08 h=0.05 l=8.40 5Stk. e=0.80; Mineralwolle, 0.10000; Styropor, 0.04000; Bitumen, 0.00005; Rigips, 0.01000)","(Ziegel, 0.005; Holz, 0.0; Bitumen, 0.002; Holz, 0.025; Holz, 0.0; Mineralwolle, 0.1; Styropor, 0.04; Bitumen, 5e-05; Rigips, 0.01)",16.800002
+Use Case 5_Auswertung,1945-1979,DG,AW,"(Putz, 0.06000; Heraklith, 0.07920; STB, 0.10080; Holz, b=0.05 h=0.03 l=5.80 23Stk. e=0.80; Holz, b=0.05 h=0.03 l=18.31 23Stk. e=0.25; Eternit, 0.00300)","(Putz, 0.06; Heraklith, 0.0792; Beton, 0.1008; Holz, 0.0; Holz, 0.0; Eternit, 0.003)",86.258002
+Use Case 5_Auswertung,1945-1979,DG,AW,"(Putz, 0.06000; Heraklith, 0.07920; STB, 0.10080; Holz, b=0.05 h=0.03 l=6.10 8Stk. e=0.93; Holz, b=0.05 h=0.03 l=7.40 25Stk. e=0.24; Eternit, 0.00300)","(Putz, 0.06; Heraklith, 0.0792; Beton, 0.1008; Holz, 0.0; Holz, 0.0; Eternit, 0.003)",52.910002
+Use Case 5_Auswertung,1945-1979,DG,AW,"(Putz, 0.02; Heraklith, 0.079; STB, 0.101; Putz, 0.04)","(Putz, 0.02; Heraklith, 0.079; Beton, 0.101; Putz, 0.04)",80.715502
+Use Case 5_Auswertung,1945-1979,DG,AW,"(Putz, 0.06000; Heraklith, 0.07920; STB, 0.10080; Holz, b=0.05 h=0.03 l=7.00 27Stk. e=0.26; Holz, b=0.05 h=0.03 l=7.00 2Stk. e=0.35; Eternit, 0.00300)","(Putz, 0.06; Heraklith, 0.0792; Beton, 0.1008; Holz, 0.0; Holz, 0.0; Eternit, 0.003)",52.910002
+Use Case 5_Auswertung,1945-1979,DG,AW,"(STB, 0.40000)","(Beton, 0.4)",7.320002
+Use Case 5_Auswertung,1945-1979,KG,AW,"(STB, 0.30000)","(Beton, 0.3)",14.545002
+Use Case 5_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Heraklith, 0.04; STB, 0.109; Putz, 0.01)","(Putz, 0.01; Heraklith, 0.04; Beton, 0.109; Putz, 0.01)",29.020002
+Use Case 5_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Ziegel, 0.06; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.06; Putz, 0.01)",100.505002
+Use Case 5_Auswertung,1945-1979,RG,IW,"(Fliesen, 0.004; Putz, 0.01; Ziegel, 0.06; Putz, 0.01)","(Fliesen, 0.004; Putz, 0.01; Ziegel, 0.06; Putz, 0.01)",84.659002
+Use Case 5_Auswertung,1945-1979,KG,IW,"(STB, 0.25000)","(Beton, 0.25)",12.436002
+Use Case 5_Auswertung,1945-1979,KG,IW,"(Ziegel, 0.12000)","(Ziegel, 0.12)",23.922002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Teppich, 0.00500; PVC, 0.00150; Beton (Estrich), 0.05000; Schüttung, 0.05000; STB, 0.15000; Putz, 0.01000)","(Teppich, 0.005; PVC, 0.0015; Estrich, 0.05; Schüttung, 0.05; Beton, 0.15; Putz, 0.01)",52.880002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Linoleum, 0.00200; Beton (Estrich), 0.05000; Schüttung, 0.05000; STB, 0.15000; Putz, 0.01000)","(Linoleum, 0.002; Estrich, 0.05; Schüttung, 0.05; Beton, 0.15; Putz, 0.01)",14.880002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Fliesen, 0.00300; Beton (Estrich), 0.05000; Schüttung, 0.05000; STB, 0.15000; Putz, 0.01000)","(Fliesen, 0.003; Estrich, 0.05; Schüttung, 0.05; Beton, 0.15; Putz, 0.01)",4.440002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(PVC, 0.00150; Beton (Estrich), 0.05000; Schüttung, 0.05000; STB, 0.15000; Putz, 0.01000)","(PVC, 0.0015; Estrich, 0.05; Schüttung, 0.05; Beton, 0.15; Putz, 0.01)",52.880002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Holz (Parkett), 0.01300; Beton (Estrich), 0.05000; Schüttung, 0.05000; Beton (Platte), 0.05000)","(Holz, 0.013; Estrich, 0.05; Schüttung, 0.05; Beton, 0.05)",29.000002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Fliesen, 0.00300; Beton (Estrich), 0.05000; Schüttung, 0.05000; Beton (Platte), 0.05000)","(Fliesen, 0.003; Estrich, 0.05; Schüttung, 0.05; Beton, 0.05)",9.440002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(PVC, 0.00150; Beton (Estrich), 0.05000; Schüttung, 0.05000; Beton (Platte), 0.05000)","(PVC, 0.0015; Estrich, 0.05; Schüttung, 0.05; Beton, 0.05)",62.000002
+Use Case 5_Auswertung,1945-1979,RG,FB,"(Laminat, 0.02000; Beton (Estrich), 0.05000; Schüttung, 0.05000; Beton (Platte), 0.05000)","(Laminat, 0.02; Estrich, 0.05; Schüttung, 0.05; Beton, 0.05)",17.800002
+Use Case 0_Auswertung,1945-1979,RG,AW,"(Putz, 0.01; Ziegel, 0.245; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.245; Putz, 0.015)",83.640002
+Use Case 0_Auswertung,1945-1979,RG,AW,"(Putz, 0.01; Ziegel, 0.375; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.375; Putz, 0.015)",123.320002
+Use Case 0_Auswertung,1945-1979,KG,AW,"(Putz, 0.01; Ziegel, 0.375; Bitumen, 0.005; Putz, 0.015)","(Putz, 0.01; Ziegel, 0.375; Bitumen, 0.005; Putz, 0.015)",23.788002
+Use Case 0_Auswertung,1945-1979,KG,AW,"(Putz, 0.01; Heraklith, 0.038; Ziegel, 0.092; Bitumen, 0.005; Putz, 0.015)","(Putz, 0.01; Heraklith, 0.038; Ziegel, 0.092; Bitumen, 0.005; Putz, 0.015)",3.510002
+Use Case 0_Auswertung,1945-1979,KG,AW,"(Ziegel, 0.250; Bitumen, 0.005)","(Ziegel, 0.25; Bitumen, 0.005)",1.638002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Ziegel, 0.08; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.08; Putz, 0.01)",68.900002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.015; Ziegel, 0.36; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.36; Putz, 0.015)",17.360002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.015; Ziegel, 0.08; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.08; Putz, 0.015)",9.720002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Ziegel, 0.18; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.18; Putz, 0.01)",12.920002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.015; Ziegel, 0.18; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.18; Putz, 0.015)",11.320002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.015; Ziegel, 0.4; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.4; Putz, 0.015)",21.000002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Ziegel, 0.4; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.4; Putz, 0.01)",22.100002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.12; Putz, 0.015)",20.700002
+Use Case 0_Auswertung,1945-1979,RG,IW,"(Putz, 0.01; Ziegel, 0.12; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.12; Putz, 0.01)",59.300002
+Use Case 0_Auswertung,1945-1979,KG,IW,"(Putz, 0.01; Ziegel, 0.36; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.36; Putz, 0.01)",42.483202
+Use Case 0_Auswertung,1945-1979,KG,IW,"(Putz, 0.015; Ziegel, 0.08; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.08; Putz, 0.015)",20.510002
+Use Case 0_Auswertung,1945-1979,KG,IW,"(Putz, 0.01; Ziegel, 0.48; Putz, 0.01)","(Putz, 0.01; Ziegel, 0.48; Putz, 0.01)",14.102002
+Use Case 0_Auswertung,1945-1979,KG,IW,"(Putz, 0.015; Ziegel, 0.18; Putz, 0.015)","(Putz, 0.015; Ziegel, 0.18; Putz, 0.015)",10.802002
+Use Case 0_Auswertung,1945-1979,DG,FB,"(Beton (Estrich), 0.04000; Mineralwolle, 0.02000; Styropor, 0.02000; Heraklith, 0.05000; Holz, 0.01500; Putz, 0.02000)","(Estrich, 0.04; Mineralwolle, 0.02; Styropor, 0.02; Heraklith, 0.05; Holz, 0.015; Putz, 0.02)",55.296002
+Use Case 0_Auswertung,1945-1979,DG,FB,"(Holz, 0.02500; Mineralwolle, 0.04000; STB, 0.13000; Heraklith, 0.05000; Putz, 0.02000)","(Holz, 0.025; Mineralwolle, 0.04; Beton, 0.13; Heraklith, 0.05; Putz, 0.02)",43.160002
+Use Case 0_Auswertung,1945-1979,RG,FB,"(Holz, 0.02000; Schlacke, 0.10000; Mineralwolle, 0.04000; STB, 0.13000; Heraklith, 0.05000)","(Holz, 0.02; Schlacke, 0.1; Mineralwolle, 0.04; Beton, 0.13; Heraklith, 0.05)",171.000002
+Use Case 0_Auswertung,1945-1979,DG,FB,"(Beton, 0.100; Ziegel (Betonträger), b=0.13 h=0.07 l=5.40 40Stk.; STB (Betonträger), b=0.13 h=0.07 l=5.40 40Stk.; Stahl (Gitterträger), l=5.40 40Stk.; Ziegel, 0.170; STB, 0.130; Putz, 0.020)","(Beton, 0.1; Ziegel, 0.0; Beton, 0.0; Stahl, 0.0; Ziegel, 0.17; Beton, 0.13; Putz, 0.02)",97.200002
+Use Case 0_Auswertung,1945-1979,DG,FB,"(Ziegel, 0.170; STB (Betonträger), b=0.13 h=0.07 l=5.20 18Stk.; Ziegel (Betonträger), b=0.13 h=0.07 l=5.20 18Stk.; Stahl (Gitterträger), l=5.20 18Stk.; Beton, 0.100; Putz, 0.020)","(Ziegel, 0.17; Beton, 0.0; Ziegel, 0.0; Stahl, 0.0; Beton, 0.1; Putz, 0.02)",43.160002
+Use Case 0_Auswertung,1945-1979,RG,FB,"(Ziegel, 0.170; STB (Betonträger), b=0.13 h=0.07 l=9.50 40Stk.; Ziegel (Betonträger), b=0.13 h=0.07 l=9.50 40Stk.; Stahl (Gitterträger), l=9.50 40Stk.; Beton, 0.100; Putz, 0.020)","(Ziegel, 0.17; Beton, 0.0; Ziegel, 0.0; Stahl, 0.0; Beton, 0.1; Putz, 0.02)",171.000002
+Use Case 0_Auswertung,1945-1979,KG,FB,"(Fliesen, 0.030; Beton (Estrich), 0.08; Bitumen, 0.002; Beton, 0.100; STB, 0.130; Ziegel, 0.170; STB (Betonträger), b=0.13 h=0.07 l=9.50 40Stk.; Ziegel (Betonträger), b=0.13 h=0.07 l=9.50 40Stk.; Stahl (Gitterträger), l=9.50 40Stk.; Putz, 0.020)","(Fliesen, 0.03; Estrich, 0.08; Bitumen, 0.002; Beton, 0.1; Beton, 0.13; Ziegel, 0.17; Beton, 0.0; Ziegel, 0.0; Stahl, 0.0; Putz, 0.02)",162.560002
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.25000)","(Beton, 0.25)",186.249252
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.25000; Styropor, 0.10000)","(Beton, 0.25; Styropor, 0.1)",330.725002
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.30000; Styropor, 0.10000; Metall (Aluminium), 0.00000)","(Beton, 0.3; Styropor, 0.1; Aluminium, 0.0)",186.968102
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.25000; Styropor, 0.10000; Metall (Aluminium), 0.00000)","(Beton, 0.25; Styropor, 0.1; Aluminium, 0.0)",392.789002
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.30000; Styropor, 0.10000)","(Beton, 0.3; Styropor, 0.1)",296.940002
+Use Case 2_Auswertung,1980-1999,RG,AW,"(STB, 0.30000)","(Beton, 0.3)",2.412002
+Use Case 2_Auswertung,1980-1999,KG,AW,"(STB, 0.35000)","(Beton, 0.35)",1.225002
+Use Case 2_Auswertung,1980-1999,KG,AW,"(STB, 0.30000)","(Beton, 0.3)",0.570002
+Use Case 2_Auswertung,1980-1999,KG,AW,"(STB, 0.18000)","(Beton, 0.18)",1.152002
+Use Case 2_Auswertung,1980-1999,KG,AW,"(STB, 0.20000)","(Beton, 0.2)",6.080002
+Use Case 2_Auswertung,1980-1999,KG,AW,"(STB, 0.30000; Styropor, 0.10000)","(Beton, 0.3; Styropor, 0.1)",29.091002
+Use Case 2_Auswertung,1980-1999,DG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 68Stk. e=0.54; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",94.128902
+Use Case 2_Auswertung,1980-1999,DG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 22Stk. e=0.56; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",30.974102
+Use Case 2_Auswertung,1980-1999,DG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 34Stk. e=0.55; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",44.098802
+Use Case 2_Auswertung,1980-1999,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 78Stk. e=0.55; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",324.536402
+Use Case 2_Auswertung,1980-1999,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 44Stk. e=0.56; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",171.504602
+Use Case 2_Auswertung,1980-1999,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=129.65 48Stk. e=0.54; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",207.699302
+Use Case 2_Auswertung,1980-1999,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 112Stk. e=0.54; Rigips, 0.01500; Fliesen, 0.00800)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015; Fliesen, 0.008)",484.631702
+Use Case 2_Auswertung,1980-1999,RG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 86Stk. e=0.54; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",359.608802
+Use Case 2_Auswertung,1980-1999,DG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.08 l=5.76 1Stk. e=5.76; STB, 0.18)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Beton, 0.18)",134.265602
+Use Case 2_Auswertung,1980-1999,KG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 67Stk. e=0.54; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",89.986502
+Use Case 2_Auswertung,1980-1999,KG,IW,"(Rigips, 0.01500; Stahl (Profil) + Mineralwolle, b=0.07 l=2.67 29Stk. e=0.55; Rigips, 0.01500)","(Rigips, 0.015; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.015)",22.700002
+Use Case 2_Auswertung,1980-1999,KG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.14 l=2.67 27Stk. e=0.54; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",36.582002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Fliesen, 0.00800; Beton, 0.10000; STB, 0.24000)","(Fliesen, 0.008; Beton, 0.1; Beton, 0.24)",117.300002
+Use Case 2_Auswertung,1980-1999,DG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000; STB (Unterzug), b=0.50 h=0.50 l=13.70 3Stk. e=4.57)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18; Beton, 0.0)",57.660002
+Use Case 2_Auswertung,1980-1999,DG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000; STB (Unterzug), b=0.18 h=0.50 l=13.70 4Stk. e=3.43)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18; Beton, 0.0)",76.880002
+Use Case 2_Auswertung,1980-1999,DG,FB,"(Fliesen, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000)","(Fliesen, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18)",18.760002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18)",437.780002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Fliesen, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000)","(Fliesen, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18)",48.370002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000; STB (Unterzug), b=0.30 h=0.24 l=4.50 9Stk. e=3.19)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18; Beton, 0.0)",362.850002
+Use Case 2_Auswertung,1980-1999,KG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18)",73.000002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.18000; STB (Unterzug), b=0.30 h=0.24 l=28.70 1Stk. e=7.26)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.18; Beton, 0.0)",98.010002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Teppich, 0.01000; Beton (Estrich), 0.05000; Mineralwolle, 0.04000; STB, 0.24000)","(Teppich, 0.01; Estrich, 0.05; Mineralwolle, 0.04; Beton, 0.24)",260.270002
+Use Case 2_Auswertung,1980-1999,RG,FB,"(Stein (Kunststein), 0.03000; Beton (Estrich), 0.07000; STB, 0.24000)","(Kunststein, 0.03; Estrich, 0.07; Beton, 0.24)",21.300002
+Use Case 2_Auswertung,1980-1999,KG,FB,"(Beton (Estrich), 0.05000; Folie, 0.00020; STB, 0.24000)","(Estrich, 0.05; Diverse Kunststoffe, 0.0002; Beton, 0.24)",179.800002
+Use Case 2_Auswertung,1980-1999,DG,D,"(Beton (Platte), 0.04000; Trennlage, 0.00300; Styropor, 0.19000; Schüttung, 0.05000; Bitumen, 0.00900; STB, 0.25000)","(Beton, 0.04; Diverse Kunststoffe, 0.003; Styropor, 0.19; Schüttung, 0.05; Bitumen, 0.009; Beton, 0.25)",50.500002
+Use Case 2_Auswertung,1980-1999,DG,D,"(Trennlage, 0.00300; Styropor, 0.19000; Schüttung, 0.05000; Bitumen, 0.00900; STB, 0.25000)","(Diverse Kunststoffe, 0.003; Styropor, 0.19; Schüttung, 0.05; Bitumen, 0.009; Beton, 0.25)",180.200002
+Use Case 2_Auswertung,1980-1999,DG,D,"(Beton (Platte), 0.04000; Trennlage, 0.00300; Styropor, 0.19000; Schüttung, 0.07000; Bitumen, 0.00900; STB, 0.25000)","(Beton, 0.04; Diverse Kunststoffe, 0.003; Styropor, 0.19; Schüttung, 0.07; Bitumen, 0.009; Beton, 0.25)",94.000002
+Use Case 2_Auswertung,1980-1999,RG,D,"(Beton (Platte), 0.04000; Trennlage, 0.00300; Styropor, 0.19000; Schüttung, 0.07000; Bitumen, 0.00900; STB, 0.25000)","(Beton, 0.04; Diverse Kunststoffe, 0.003; Styropor, 0.19; Schüttung, 0.07; Bitumen, 0.009; Beton, 0.25)",101.450002
+Use Case 7_Auswertung,1980-1999,DG,AW,"(STB, 0.16000; Styropor, 0.08500; Putz, 0.00500)","(Beton, 0.16; Styropor, 0.085; Putz, 0.005)",105.600002
+Use Case 7_Auswertung,1980-1999,DG,AW,"(Ziegel, 0.144; STB, 0.152; Styropor, 0.078; Putz, 0.025)","(Ziegel, 0.144; Beton, 0.152; Styropor, 0.078; Putz, 0.025)",74.600002
+Use Case 7_Auswertung,1980-1999,DG,AW,"(STB, 0.15000; Styropor, 0.13800; Putz, 0.01200)","(Beton, 0.15; Styropor, 0.138; Putz, 0.012)",30.600002
+Use Case 7_Auswertung,1980-1999,DG,AW,"(STB, 0.12759; Styropor, 0.15862; Putz, 0.01379)","(Beton, 0.12759; Styropor, 0.15862; Putz, 0.01379)",36.075002
+Use Case 7_Auswertung,1980-1999,RG,AW,"(Putz, 0.025; Styropor, 0.078; STB, 0.152; Ziegel, 0.144; Stahl, 0.001)","(Putz, 0.025; Styropor, 0.078; Beton, 0.152; Ziegel, 0.144; Stahl, 0.001)",86.400002
+Use Case 7_Auswertung,1980-1999,RG,AW,"(Putz, 0.025; Ziegel, 0.144; STB, 0.152; Styropor, 0.078; Metall (Aluträger), 0.00500; Stahl, 0.002)","(Putz, 0.025; Ziegel, 0.144; Beton, 0.152; Styropor, 0.078; Aluminium, 0.005; Stahl, 0.002)",57.330002
+Use Case 7_Auswertung,1980-1999,RG,AW,"(Ziegel, 0.144; STB, 0.152; Styropor, 0.078; Putz, 0.025)","(Ziegel, 0.144; Beton, 0.152; Styropor, 0.078; Putz, 0.025)",552.856002
+Use Case 7_Auswertung,1980-1999,RG,AW,"(STB, 0.14750; Styropor, 0.09750; Putz, 0.00500)","(Beton, 0.1475; Styropor, 0.0975; Putz, 0.005)",419.555002
+Use Case 7_Auswertung,1980-1999,RG,AW,"(STB, 0.11800; Styropor, 0.07800; Putz, 0.00400)","(Beton, 0.118; Styropor, 0.078; Putz, 0.004)",393.038002
+Use Case 7_Auswertung,1980-1999,KG,AW,"(STB, 0.30020; Styropor, 0.07980)","(Beton, 0.3002; Styropor, 0.0798)",623.734002
+Use Case 7_Auswertung,1980-1999,KG,AW,"(STB, 0.22120; Styropor, 0.05880)","(Beton, 0.2212; Styropor, 0.0588)",46.000002
+Use Case 7_Auswertung,1980-1999,DG,IW,"(STB, 0.08000)","(Beton, 0.08)",34.320002
+Use Case 7_Auswertung,1980-1999,DG,IW,"(STB, 0.15000)","(Beton, 0.15)",30.360002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=2.80 246Stk. e=0.63; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",535.460002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Mineralwolle, 0.08; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Mineralwolle, 0.08; Rigips, 0.03; Fliesen, 0.005)",152.544002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=2.80 68Stk. e=0.64; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03; Fliesen, 0.005)",209.632002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=2.80 350Stk. e=0.63; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03; Fliesen, 0.005)",513.936002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=2.80 14Stk. e=0.65; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",271.696002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=2.80 60Stk. e=0.64; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",97.280002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(STB, 0.14940; Putz, 0.03060)","(Beton, 0.1494; Putz, 0.0306)",1332.382002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=3.30 177Stk. e=0.63; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",494.532002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=3.30 56Stk. e=0.63; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03; Fliesen, 0.005)",95.900002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=3.30 7Stk. e=0.65; Rigips, 0.03000)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03)",165.528002
+Use Case 7_Auswertung,1980-1999,RG,IW,"(Rigips, 0.03000; Stahl (Profil) + Mineralwolle, b=0.08 l=3.30 7Stk. e=0.65; Rigips, 0.03000; Fliesen, 0.00500)","(Rigips, 0.03; Stahl, 0.0; Mineralwolle, 0.0; Rigips, 0.03; Fliesen, 0.005)",90.288002
+Use Case 7_Auswertung,1980-1999,DG,FB,"(STB, 0.35000)","(Beton, 0.35)",1253.360002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Terrazzo, 0.03000; Beton (Estrich), 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kunststein, 0.03; Estrich, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",443.900002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Fliesen, 0.05000; Beton (Estrich), 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Fliesen, 0.05; Estrich, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",136.920002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Kautschuk, 0.00300; Beton (Estrich), 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kautschuk, 0.003; Estrich, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",556.200002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Terrazzo, 0.03000; Beton, 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kunststein, 0.03; Beton, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",443.900002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Fliesen, 0.05000; Beton, 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Fliesen, 0.05; Beton, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",136.920002
+Use Case 7_Auswertung,1980-1999,RG,FB,"(Kautschuk, 0.00300; Beton, 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kautschuk, 0.003; Beton, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",556.200002
+Use Case 7_Auswertung,1980-1999,KG,FB,"(Terrazzo, 0.03000; Beton, 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kunststein, 0.03; Beton, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",774.700002
+Use Case 7_Auswertung,1980-1999,KG,FB,"(Fliesen, 0.05000; Beton, 0.08000; Folie, 0.00010; Schüttung, 0.04000; Mineralwolle, 0.03000; Holz, 0.01500; STB, 0.25000)","(Fliesen, 0.05; Beton, 0.08; Diverse Kunststoffe, 0.0001; Schüttung, 0.04; Mineralwolle, 0.03; Holz, 0.015; Beton, 0.25)",60.580002
+Use Case 7_Auswertung,1980-1999,KG,FB,"(Kautschuk, 0.00300; Beton, 0.08000; Folie, 0.00010; Mineralwolle, 0.03000; Schüttung, 0.04000; STB, 0.25000)","(Kautschuk, 0.003; Beton, 0.08; Diverse Kunststoffe, 0.0001; Mineralwolle, 0.03; Schüttung, 0.04; Beton, 0.25)",545.600002
+Use Case 7_Auswertung,1980-1999,DG,D,"(Metall (Kupfer), 0.00010; Trennlage, 0.00300; Schüttung, 0.12000; Styropor, 0.19000; Bitumen, 0.01700; Beton (Platte), 0.04000)","(Kupfer, 0.0001; Diverse Kunststoffe, 0.003; Schüttung, 0.12; Styropor, 0.19; Bitumen, 0.017; Beton, 0.04)",919.460002
+Use Case 7_Auswertung,1980-1999,RG,D,"(Beton (Platte), 0.20000; Stahl, 0.00200)","(Beton, 0.2; Stahl, 0.002)",10.140002
+Use Case 7_Auswertung,1980-1999,RG,D,"(Metall (Kupfer), 0.00010; Trennlage, 0.00300; Schüttung, 0.12000; Styropor, 0.19000; Bitumen, 0.01700; Beton (Platte), 0.04000)","(Kupfer, 0.0001; Diverse Kunststoffe, 0.003; Schüttung, 0.12; Styropor, 0.19; Bitumen, 0.017; Beton, 0.04)",29.000002
+Use Case 7_Auswertung,1980-1999,RG,D,"(Metall (Kupfer), 0.00010; Trennlage, 0.00300; Schüttung, 0.14000; Styropor, 0.19000; Bitumen, 0.01700; Beton (Platte), 0.25000)","(Kupfer, 0.0001; Diverse Kunststoffe, 0.003; Schüttung, 0.14; Styropor, 0.19; Bitumen, 0.017; Beton, 0.25)",44.050002
