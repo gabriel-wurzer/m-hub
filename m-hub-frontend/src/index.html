@@ -7,10 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="/assets/branding/favicon.ico?v=02ae199f6928">
   <link rel="preload" href="/assets/branding/logo.svg?v=d0cef173bfa3" as="image" />
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Schriften liegen im Projekt, nicht bei Google. Ohne das zeigen die
+       mat-icon-Elemente ihren Ligatur-Text ("map", "shopping_cart"), sobald
+       fonts.googleapis.com nicht erreichbar ist: kein Internet, ein Proxy oder
+       ein Inhaltsblocker im Browser reichen dafuer. -->
+  <link href="/assets/fonts/fonts.css" rel="stylesheet">
 </head>
 <body>
   <app-root></app-root>

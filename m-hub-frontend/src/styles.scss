@@ -1,8 +1,9 @@
 @use '@angular/material' as mat;
 @use 'theme-setup' as vars;
 
-@import url("https://use.typekit.net/pox7hcz.css");
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap");
+// Keine Schriften mehr von aussen. Montserrat kommt aus assets/fonts/fonts.css,
+// und das Typekit-Blatt lieferte nur "manometer-sans", das im ganzen Projekt
+// nirgends verwendet wird.
 
 
 // Define a custom theme
