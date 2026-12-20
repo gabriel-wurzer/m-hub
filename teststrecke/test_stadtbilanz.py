@@ -75,9 +75,10 @@ def run(r):
         return
 
     kopf = {z.split(";", 1)[0]: z.split(";", 1)[1] for z in zeilen if ";" in z}
-    r.check("kopfblock nennt die quelle als hochrechnung",
-            "Markov" in kopf.get("Quelle", "") and "nicht geeicht" in kopf.get("Quelle", ""),
-            kopf.get("Quelle", "(fehlt)"))
+    quelle = kopf.get("Quelle", "")
+    r.check("kopfblock kennzeichnet modell, standardwerte UND vorlaeufige zuordnung",
+            all(wort in quelle for wort in ("Markov-Modell", "Standardwerte", "vorl\u00e4ufig")),
+            quelle or "(fehlt)")
     r.check("kopfblock traegt abfragezeitpunkt", bool(kopf.get("Abgefragt", "").strip()),
             kopf.get("Abgefragt", "(fehlt)"))
     r.check("kopfblock weist bekannt/geschaetzt und rueckfall aus",

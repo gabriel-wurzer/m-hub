@@ -145,10 +145,15 @@
   }
 }
 
-/* Kopfzeilen des City-Endpoints: Datenquelle und Gebaeudezahlen, bewusst leise. */
+/* Kopfzeilen des City-Endpoints: woher die Zahlen kommen, wie vorlaeufig sie sind und
+   wie viele Gebaeude dahinterstehen. Bewusst nicht leise: wer die Tabelle abschreibt,
+   muss die Vorbehalte gesehen haben. */
 .us-note {
-  margin: 0.25rem 0 0;
-  font-size: 0.8125rem;
-  line-height: 1.45;
-  color: rgba(0, 0, 0, 0.6);
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid #c8a24a;
+  background: rgba(200, 162, 74, 0.08);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.78);
 }
