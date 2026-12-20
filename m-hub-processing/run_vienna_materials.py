@@ -8,8 +8,10 @@ Die Bauperiode kommt aus building_period_prediction.csv.gz, demselben Schnappsch
 den deploy.sh in die Datenbank laedt: bekannte Perioden der Stadt Wien haben darin
 Vorrang (source=known_bp), der Rest ist geschaetzt (source=predicted / known_coarse).
 
-STANDARDWERTE, NICHT GEEICHT: Geometriekonstanten und Rohdichten sind Richtwerte,
-an keinem Wiener Bestand kalibriert. Das Ergebnis ist eine Groessenordnung.
+Hochrechnung aus dem Markov-Modell, Standardwerte fuer Dichten und Geometrie,
+Zuordnung zu Materialgruppen vorlaeufig. Je Zelle gehen ALLE vom Modell
+vorgeschlagenen Schichtfolgen ein, nach ihrer Wahrscheinlichkeit gewichtet
+(siehe apply_materials.K_ZELLE), nicht nur die wahrscheinlichste.
 
   python run_vienna_materials.py              nur Bericht
   python run_vienna_materials.py --schreiben  zusaetzlich die beiden CSV fuer die DB
@@ -78,6 +80,8 @@ t2 = time.time()
 total_vol = defaultdict(float)
 period_mass = defaultdict(float)             # Masse [kg] je Bauperiode
 elem_mass = defaultdict(float)               # Masse [kg] je (Ort, Art) — Diagnose
+ueberdick_kg = 0.0                           # Mehrmasse aus Folgen, die dicker sind als T
+ueberdick_zellen = {}                        # (bp, ort, art) -> (gemischte Dicke, T)
 bp_mat = defaultdict(lambda: [0.0, 0.0])     # (bp5, material) -> [m3, kg]
 zeilen = []                                  # je Gebaeude: eine Zeile fuer die DB
 DENS = am.DENSITY
@@ -107,9 +111,23 @@ for row in para.itertuples(index=False):
     for ort, art, area in am.ort_split(r):              # nur noch Bauteil-Diagnose
         if area <= 0:
             continue
-        T = r["wall_thickness_m"] if art == "AW" else am.catalog_T(bp, ort, art)
-        for material, t in am.element_profile(bp, ort, art, float(T)):
-            elem_mass[(ort, art)] += t * area * DENS.get(material, am.DENSITY_DEFAULT)
+        T = float(r["wall_thickness_m"]) if art == "AW" else am.catalog_T(bp, ort, art)
+        profil = am.element_profile(bp, ort, art, T)
+        kg_element = sum(t * area * DENS.get(m, am.DENSITY_DEFAULT) for m, t in profil)
+        elem_mass[(ort, art)] += kg_element
+        # Ueberdicke ausweisen statt zurechtstutzen (siehe apply_materials.element_profile).
+        # Gemessen wird, was die FERTIGE Mischung zu viel traegt: skaliert man ihre Dicken
+        # proportional auf T, faellt genau der Faktor (1 - T/dicke) der Elementmasse weg —
+        # unabhaengig von den Dichten, weil die Skalierung in der Dicke linear ist
+        # (nachgerechnet: Massenverhaeltnis = T/dicke auf 12 Nachkommastellen, bei zehn
+        # verschiedenen Dichten von 20 bis 7850 kg/m3). Die Alternative, jede ueberdicke
+        # Einzelfolge VOR dem Mischen auf T zu stutzen, misst etwas anderes (sie veraendert
+        # auch die Materialmischung) und ergaebe 17.722 t statt 15.858 t; sie beschreibt
+        # aber eine Rechnung, die hier gar nicht gelaufen ist.
+        dicke = sum(t for _m, t in profil)
+        if dicke > T + 1e-9:
+            ueberdick_kg += (1.0 - T / dicke) * kg_element
+            ueberdick_zellen[(bp, ort, art)] = (dicke, T)
     for typ, material, dicke, area in am.iw_split(r):
         if area > 0:
             elem_mass[("IW", typ)] += dicke * area * DENS.get(material, am.DENSITY_DEFAULT)
@@ -121,7 +139,9 @@ tot_kg = sum(total_mass.values())
 tot_m3 = sum(total_vol.values())
 
 print("\n" + "=" * 66)
-print("MATERIALBILANZ WIENER GEBAEUDEBESTAND  (Modell, Standardwerte, nicht geeicht)")
+print("MATERIALBILANZ WIENER GEBAEUDEBESTAND")
+print("Hochrechnung aus dem Markov-Modell, Standardwerte fuer Dichten und Geometrie,")
+print("Zuordnung zu Materialgruppen vorlaeufig.")
 print("=" * 66)
 print(f"Gesamt: {tot_kg/1e9:.1f} Mio t   /   {tot_m3/1e6:.1f} Mio m3")
 
@@ -148,6 +168,28 @@ for (ort, art), kg in sorted(elem_mass.items(), key=lambda x: x[1], reverse=True
 
 deflt_kg = sum(kg for mat, kg in total_mass.items() if mat not in am.DENSITY)
 print(f"\nMasse aus Dichte-Default (Abdeckungscheck): {100*deflt_kg/tot_kg:.1f}%")
+
+if ueberdick_zellen:
+    print(f"\nZellen, deren Schichtfolgen dicker sind als die Gesamtstaerke T "
+          f"({len(ueberdick_zellen)} von {len(am._profile_cache)}):")
+    for (bp_z, ort_z, art_z), (dicke, T_z) in sorted(ueberdick_zellen.items()):
+        print(f"  {bp_z} {ort_z} {art_z}: gemischt {dicke*1000:.3f} mm gegen T {T_z*1000:.1f} mm")
+    print(f"  Skalierte man diese Aufbauten proportional auf T zurueck, saenke die "
+          f"Stadtmasse um {ueberdick_kg/1e3:,.3f} t "
+          f"({100*ueberdick_kg/tot_kg:.4f}% der Gesamtmasse).")
+    print("  Nicht wegkorrigiert: die Ursache liegt im Katalog, nicht in der Rechnung.")
+
+# Strittige Zuordnungen mit ihrem Massengewicht — die Begruendungen stehen in
+# material_groups.STRITTIG, die Zahlen gibt es nur hier.
+print("\nStrittige Zuordnungen zu Materialgruppen (vorlaeufig), nach Masse:")
+strittig_kg = 0.0
+for material, grp, _satz in mg.STRITTIG:
+    kg = total_mass.get(material, 0.0)
+    strittig_kg += kg
+    print(f"  {kg/1e9:7.2f} Mio t  {100*kg/tot_kg:4.1f}%  {material} -> Gruppe {grp} "
+          f"({mg.GRUPPEN_NAME[grp]})")
+print(f"  {strittig_kg/1e9:7.2f} Mio t  {100*strittig_kg/tot_kg:4.1f}%  SUMME strittig")
+print("  Begruendung je Fall: python material_groups.py")
 
 if not schreiben:
     print("\n(ohne --schreiben: nichts in die CSV geschrieben)")

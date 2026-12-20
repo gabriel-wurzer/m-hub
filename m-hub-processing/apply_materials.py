@@ -190,18 +190,42 @@ def iw_split(row):
 
 _profile_cache = {}
 
+# Alle Schichtfolgen, die das Modell je Zelle vorschlaegt, nach ihrer Wahrscheinlichkeit
+# gewichtet — nicht nur die wahrscheinlichste. In manchen Zellen traegt die oberste Folge
+# nur 13 % der Wahrscheinlichkeit (1919-1944 RG FB), k=1 warf dort also 87 % der
+# Modellaussage weg und liess seltene Lagen wie Stahl und Glas voellig verschwinden.
+# mk.predict normiert die Wahrscheinlichkeiten ueber die zurueckgegebenen Folgen auf 1.
+# Die Beam-Suche findet hoechstens einige Dutzend Folgen je Zelle (gemessen: 1 bis 37),
+# K_ZELLE schneidet also nie ab und meint wirklich "alle vorgeschlagenen".
+K_ZELLE = 999
+
 
 def element_profile(bp, ort, art, T):
-    """[(material, dicke)] fuer ein Element. Gecacht: haengt nur an (bp,ort,art,T),
-    nicht am Einzelgebaeude -> ein Markov/Dicke-Lauf je Zelle statt je Gebaeude."""
+    """[(material, dicke)] fuer ein Element: die wahrscheinlichkeitsgewichtete Mischung
+    aller vom Modell vorgeschlagenen Schichtfolgen. Gecacht: haengt nur an (bp,ort,art,T),
+    nicht am Einzelgebaeude -> ein Markov/Dicke-Lauf je Zelle statt je Gebaeude.
+
+    Jede Folge wird auf die Gesamtstaerke T allokiert (material_thickness.predict_C), die
+    Mischung ist also der gewichtete Mittelwert der Schichtdicken, keine Summe mehrerer
+    Aufbauten uebereinander. Ein Material, das in mehreren Folgen vorkommt, sammelt
+    entsprechend Dicke an; eines, das nur in einer seltenen Folge steht, bekommt wenig.
+
+    ACHTUNG, bekannte Ungenauigkeit: predict_C begrenzt nur die variablen Schichten auf
+    den Rest von T. Enthaelt eine Folge Fixschichten, die zusammen schon dicker sind als T,
+    bleibt sie ueberdick, und die Mischung uebernimmt das anteilig. Hier wird NICHT auf T
+    zurueckskaliert: die Ursache liegt im Katalog (Aufbauten, deren eigene Schichtdicken
+    die mittlere Gesamtstaerke ihrer Zelle uebersteigen), und ein Zurechtstutzen wuerde das
+    verdecken. run_vienna_materials.py weist die dadurch entstehende Mehrmasse aus.
+    """
     key = (bp, ort, art, round(float(T), 4))
     if key not in _profile_cache:
-        pred = mk.predict(bp, ort, art, k=1)
-        if pred and pred[0][0]:
-            seq = pred[0][0]
-            _profile_cache[key] = list(zip(seq, th.predict_C(seq, bp, ort, art, T)))
-        else:
-            _profile_cache[key] = []
+        misch = defaultdict(float)
+        for seq, p in mk.predict(bp, ort, art, k=K_ZELLE):
+            if not seq:
+                continue
+            for material, dicke in zip(seq, th.predict_C(seq, bp, ort, art, T)):
+                misch[material] += p * dicke
+        _profile_cache[key] = list(misch.items())
     return _profile_cache[key]
 
 
