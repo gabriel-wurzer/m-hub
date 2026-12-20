@@ -21,6 +21,8 @@ Start:  cd m-hub-processing && python plausibility_api.py   (lauscht auf 127.0.0
 import itertools
 import json
 import base64
+import importlib
+import math
 import os
 import urllib.request
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -48,12 +50,7 @@ BP = {"unbekannt": "unbekannt", "vor 1919": "bis 1918", "bis 1918": "bis 1918",
 # fast direkt, darum bleiben nur die Faelle wo m-hub anders heisst als die Kategorie.
 # Nicht gelistete gehen unveraendert durch; fehlt die Kategorie (Blei, Messing, Moertel,
 # Papier), meldet der Check sie ehrlich als unbekannt.
-ALIAS = {
-    "Linol": ("Linoleum",),
-    "Mineralfaser": ("Mineralwolle",),
-    "Terrazzo": ("Kunststein",),
-    "Keramik": ("Fliesen", "Steinzeug"),
-}
+from material_alias import ALIAS   # eigene Datei: Check und Nachtlauf uebersetzen gleich
 
 # Nur fuer den /vocab-Report: m-hubs geschlossenes Materialvokabular.
 MHUB_MATERIALS = [
@@ -140,6 +137,27 @@ def _cat_grid():
                 yield bp, ort, art
 
 
+# Was in der Zelle wirklich steckt. "gemessen" ist dem Katalog aus den elf
+# Vermessungen vorbehalten; die ab-2000-Referenz ist ein KI-Vorschlag und die
+# Nutzerzeilen kommen aus dem Betrieb. Vorher trugen alle drei dasselbe Etikett.
+QUELL_LABEL = {"vermessung": "gemessen", "nutzer": "nutzereingabe", "referenz": "referenz"}
+QUELL_RANG = ["vermessung", "nutzer", "referenz"]
+
+
+def _zellen_quellen(bp, ort, art):
+    """Zeilenzahl je Quelle in dieser Zelle."""
+    teil = mk.df[(mk.df.bauperiode == bp) & (mk.df.ort == ort) & (mk.df.art == art)]
+    return {q: int(n) for q, n in teil.groupby("quelle").size().items()}
+
+
+def _leitquelle(zellen_quellen):
+    """Das Etikett der Zelle: die belastbarste Quelle, die sie tatsaechlich hat."""
+    for q in QUELL_RANG:
+        if zellen_quellen.get(q):
+            return QUELL_LABEL[q]
+    return "modell"
+
+
 def catalog(k=3):
     """VOLLSTAENDIGER Aufbauten-Katalog: jede sinnvolle (Bauperiode, Ort, Art)-Zelle
     bekommt typische Aufbauten. Wo gemessen -> observed_top (quelle 'gemessen'),
@@ -157,23 +175,32 @@ def catalog(k=3):
                                             _cat_idx(CAT_ART_ORDER, t[2])))
     cells = []
     for bp, ort, art in ordered:
-        tops = mk.observed_top(bp, ort, art, k)
-        if tops:
-            quelle = "gemessen"
+        beobachtet = mk.observed_top_mit_quelle(bp, ort, art, k)
+        zelle = _zellen_quellen(bp, ort, art)
+        if beobachtet:
+            tops = [(folge, anteil) for folge, anteil, _ in beobachtet]
+            je_aufbau = [_leitquelle(q) for _, _, q in beobachtet]
+            # Die Zelle traegt das Etikett dessen, was sie TATSAECHLICH ZEIGT.
+            # Nach allen Zeilen der Zelle zu gehen hiesse: eine Vermessung
+            # irgendwo darin macht auch einen Nutzeraufbau zu "gemessen".
+            quelle = _leitquelle({q: 1 for _, _, qs in beobachtet for q in qs})
         else:
             tops = mk.predict(bp, ort, art, k)   # Modell fuellt die Luecke (Backoff)
+            je_aufbau = ["modell"] * len(tops)
             quelle = "modell"
+            zelle = {}
         if not tops:
             continue
-        n_mess = int(len(mk.df[(mk.df.bauperiode == bp) & (mk.df.ort == ort) & (mk.df.art == art)]))
+        n_mess = int(sum(zelle.values()))
         cells.append({
             "bauperiode": bp, "ort": ort, "art": art,
             "ort_label": CAT_ORT_LABEL.get(ort, ort),
             "art_label": CAT_ART_LABEL.get(art, art),
             "quelle": quelle,
+            "quellen": zelle,
             "n": n_mess,
-            "aufbauten": [{"folge": mats, "anteil": round(float(share), 4)}
-                          for mats, share in tops],
+            "aufbauten": [{"folge": mats, "anteil": round(float(share), 4), "quelle": q}
+                          for (mats, share), q in zip(tops, je_aufbau)],
         })
     # _cat_grid liefert schon sortiert (Periode->Ort->Art)
     return {"cells": cells, "period_order": CAT_PERIOD_ORDER,
@@ -215,6 +242,20 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         pfad = self.path.rstrip("/")
+        if pfad == "/reload":
+            # Kontrollierter Neustand nach dem Nachtlauf: material_markov liest
+            # beim Import, also laedt ein reload Katalog, Referenz und die frisch
+            # geschriebenen Nutzerzeilen neu und baut die Uebergangstabellen auf.
+            # Der HTTPServer bedient eine Anfrage nach der anderen, waehrend des
+            # reloads liest also niemand mit.
+            try:
+                importlib.reload(mk)
+                self._send(200, {"status": "ok", "zeilen": int(len(mk.df)),
+                                 "quellen": {q: int(n) for q, n
+                                             in mk.df.groupby("quelle").size().items()}})
+            except Exception as e:
+                self._send(500, {"error": str(e)})
+            return
         if pfad == "/write":
             # Eine hochgeladene Datei (base64) in den Filer legen. Fuer Medien,
             # die erst am Inserat entstehen: Fotos und Zertifikate aus der
@@ -281,7 +322,23 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         p = self.path.rstrip("/")
         if p == "/health":
-            self._send(200, {"status": "ok", "vocab": len(mk.VOCAB)})
+            # Nicht nur "der Prozess lebt". Ein gescheiterter /reload kann das
+            # Modell halb geladen zuruecklassen; dann antwortet der Dienst zwar,
+            # aber jeder Check scheitert. Das muss hier sichtbar werden, sonst
+            # meldet compose stundenlang "healthy" auf einen toten Dienst.
+            try:
+                zeilen, vokabeln = int(len(mk.df)), len(mk.VOCAB)
+                # Dass check() nicht wirft, belegt kein brauchbares Modell: auf
+                # null Zeilen laeuft es anstandslos durch und antwortet Unsinn.
+                # Also auf Substanz schauen.
+                if zeilen == 0 or vokabeln == 0:
+                    raise ValueError(f"Modell ist leer ({zeilen} Zeilen, {vokabeln} Materialien)")
+                r = mk.check(["Putz", "Ziegel", "Putz"], "bis 1918", "RG", "AW")
+                if r.get("tier") != 3 or not math.isfinite(r.get("fwd", float("nan"))):
+                    raise ValueError(f"Referenzaufbau wird nicht mehr erkannt: {r}")
+                self._send(200, {"status": "ok", "vocab": vokabeln, "zeilen": zeilen})
+            except Exception as e:
+                self._send(503, {"status": "modell nicht benutzbar", "error": str(e)})
             return
         if p == "/vocab":
             self._send(200, vocab_report())
@@ -299,7 +356,7 @@ if __name__ == "__main__":
     HOST = os.environ.get("PLAUSIBILITY_HOST", "127.0.0.1")   # Container setzt 0.0.0.0
     PORT = int(os.environ.get("PLAUSIBILITY_PORT", "8971"))
     v = vocab_report()
-    print(f"plausibility-service on {HOST}:{PORT}  (POST /check, POST /copy, GET /health, GET /vocab)")
+    print(f"plausibility-service on {HOST}:{PORT}  (POST /check, POST /copy, POST /reload, GET /health, GET /vocab, GET /catalog)")
     print(f"  Vokabular: {len(v['direkt'])} von {v['mhub']} m-hub-Materialien direkt im Katalog, "
           f"{len(v['uebersetzt'])} uebersetzt, {len(v['ohne_entsprechung'])} ohne Entsprechung")
     if v["ohne_entsprechung"]:

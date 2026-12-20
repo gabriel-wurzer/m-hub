@@ -74,3 +74,8 @@ m-hub-frontend/httpd.conf
 m-hub-backend/data/.config.nodes.json
 m-hub-backend/data/.config.nodes.json.backup
 m-hub-backend/data/.sessions.json
+
+# Trainingsdaten aus dem Nachtlauf (nightly_retrain.py). Entstehen zur Laufzeit
+# im geteilten Volume, nicht im Repo: die CSV, die Sperrdatei und die Marke des
+# laufenden Veroeffentlichens.
+m-hub-processing/data/nutzer/

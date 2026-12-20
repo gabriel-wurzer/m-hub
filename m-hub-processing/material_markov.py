@@ -19,12 +19,14 @@ import os
 import re
 from collections import defaultdict
 
+import numpy as np
 import pandas as pd
 
 # Katalog liegt gebuendelt beim Service. Skript-relativ, damit CWD egal ist:
 # lokal aus m-hub-processing/, im Container aus /app.
 SRC = os.path.join(os.path.dirname(__file__), "data", "aufbauten_katalog.xlsx")   # Wolfgangs Kategorie-Katalog bp1-4 (gemessen, 11 Vermessungen)
 BP5 = os.path.join(os.path.dirname(__file__), "data", "bp5_referenz.csv")          # ab 2000: Wolfgang-Referenz (KI-Vorschlag, keine Messung)
+NUTZER = os.path.join(os.path.dirname(__file__), "data", "nutzer", "nutzer_aufbauten.csv")  # erzeugt vom Nachtlauf (nightly_retrain.py), liegt im geteilten Volume
 S, E = "<S>", "<E>"
 
 
@@ -50,32 +52,79 @@ def parse_materials(mat):
     return out
 
 
-df = pd.read_excel(SRC, sheet_name="Ergebnis")
-df.columns = ["bauperiode", "ort", "art", "mat", "nettoflaeche",
-              "anteil", "pct_po", "stk", "staerke"]
-if os.path.exists(BP5):
-    df = pd.concat([df, pd.read_csv(BP5)], ignore_index=True)   # ab-2000-Referenzzeilen dazu
-df = df.dropna(subset=["mat"]).copy()
-df["seq"] = df["mat"].map(parse_materials)
-df = df[df["seq"].map(len) > 0].copy()   # reine Balken-Zeilen (leere Folge) raus
-df["w"] = df["nettoflaeche"].fillna(0).clip(lower=0) + 0.01
+# Drei Quellen, und sie bleiben unterscheidbar. "gemessen" darf nur heissen, was
+# wirklich vermessen wurde; die ab-2000-Referenz ist ein Vorschlag und die
+# Nutzerzeilen sind Eingaben aus dem Betrieb. Ohne die Spalte sahen in der App
+# alle drei gleich aus.
+SPALTEN = ["bauperiode", "ort", "art", "mat", "nettoflaeche",
+           "anteil", "pct_po", "stk", "staerke"]
+
+from material_alias import ALIAS   # eigene Datei, damit sie niemand ueber das Modell laden muss
 
 
 def levels(bp, ort, art):
     return [(bp, ort, art), (ort, art), (art,), ()]
 
 
-# weighted transition counts, 2nd- and 1st-order, at every backoff level
-t2 = defaultdict(lambda: defaultdict(float))   # t2[lvl][(p2, p1, nxt)] += w
-t1 = defaultdict(lambda: defaultdict(float))   # t1[lvl][(p1, nxt)] += w
-for _, r in df.iterrows():
-    s2 = [S, S] + r["seq"] + [E]
-    s1 = [S] + r["seq"] + [E]
-    for lvl in levels(r.bauperiode, r.ort, r.art):
-        for a, b, c in zip(s2, s2[1:], s2[2:]):
-            t2[lvl][(a, b, c)] += r.w
-        for a, b in zip(s1, s1[1:]):
-            t1[lvl][(a, b)] += r.w
+def _laden():
+    """Katalog, Referenz und Nutzerzeilen einlesen und die Uebergangstabellen bauen.
+
+    Alles passiert in lokalen Namen und wird erst am Ende zurueckgegeben. Das ist
+    der Punkt: `importlib.reload` fuehrt dieses Modul erneut aus, und wenn das
+    Einlesen dabei scheitert, darf der laufende Dienst nicht mit einem halb
+    geladenen Modell zurueckbleiben. Fliegt hier etwas, bleiben df/t1/t2/VOCAB
+    auf ihrem letzten funktionierenden Stand.
+    """
+    df = pd.read_excel(SRC, sheet_name="Ergebnis")
+    df.columns = SPALTEN
+    df["quelle"] = "vermessung"
+    for pfad, marke in ((BP5, "referenz"), (NUTZER, "nutzer")):
+        if not os.path.exists(pfad):
+            continue
+        zu = pd.read_csv(pfad)
+        fehlend = [c for c in ("bauperiode", "ort", "art", "mat") if c not in zu.columns]
+        if fehlend:
+            raise ValueError(f"{os.path.basename(pfad)}: Spalten fehlen: {', '.join(fehlend)}")
+        zu["quelle"] = marke
+        df = pd.concat([df, zu], ignore_index=True)
+    df = df.dropna(subset=["mat"]).copy()
+    df["seq"] = df["mat"].map(parse_materials)
+    df = df[df["seq"].map(len) > 0].copy()   # reine Balken-Zeilen (leere Folge) raus
+    df["w"] = pd.to_numeric(df["nettoflaeche"], errors="coerce").fillna(0).clip(lower=0) + 0.01
+
+    # weighted transition counts, 2nd- and 1st-order, at every backoff level
+    t2 = defaultdict(lambda: defaultdict(float))   # t2[lvl][(p2, p1, nxt)] += w
+    t1 = defaultdict(lambda: defaultdict(float))   # t1[lvl][(p1, nxt)] += w
+    for _, r in df.iterrows():
+        s2 = [S, S] + r["seq"] + [E]
+        s1 = [S] + r["seq"] + [E]
+        for lvl in levels(r.bauperiode, r.ort, r.art):
+            for a, b, c in zip(s2, s2[1:], s2[2:]):
+                t2[lvl][(a, b, c)] += r.w
+            for a, b in zip(s1, s1[1:]):
+                t1[lvl][(a, b)] += r.w
+
+    vocab = {m for seq in df["seq"] for m in seq}
+
+    # Erst pruefen, dann uebernehmen. Die Zuweisung weiter unten passiert nur,
+    # wenn hier nichts fliegt; ein unbrauchbares Modell darf ein funktionierendes
+    # nicht ersetzen. Ohne das reichte eine Zeile mit unendlicher Flaeche: das
+    # Laden lief sauber durch, und erst jede spaetere Rechnung scheiterte.
+    if df.empty:
+        raise ValueError("Katalog ist leer, kein Modell zu bauen")
+    if not vocab:
+        raise ValueError("kein Materialvokabular, kein Modell zu bauen")
+    nicht_endlich = int((~np.isfinite(df["w"])).sum())
+    if nicht_endlich:
+        raise ValueError(f"{nicht_endlich} Zeile(n) mit nicht endlichem Gewicht")
+    # Die neu gebauten Tabellen direkt pruefen, nicht ueber _step_probs: das
+    # liest die globalen t1/t2, und die zeigen hier noch auf das alte Modell.
+    global_lvl = ()
+    masse = sum(t2[global_lvl].values()) if global_lvl in t2 else 0.0
+    if not math.isfinite(masse) or masse <= 0.0:
+        raise ValueError("Uebergangstabellen sind leer oder nicht endlich")
+
+    return df, t1, t2, vocab
 
 
 def next_dist(p2, p1, bp, ort, art, min_mass=0.5):
@@ -127,6 +176,26 @@ def predict(bp, ort, art, k=3, beam=12, max_len=6):
     return [(list(key), p / tot) for key, p in ranked]
 
 
+def observed_top_mit_quelle(bp, ort, art, k=3):
+    """Wie observed_top, nennt aber je Folge auch, woher sie stammt.
+
+    Die Zelle als Ganzes zu etikettieren reicht nicht: steht in ihr eine einzige
+    Vermessung, hiesse sie "gemessen", auch wenn der oben angezeigte Aufbau aus
+    einer Nutzereingabe kommt.
+    """
+    sub = df[(df.bauperiode == bp) & (df.ort == ort) & (df.art == art)]
+    if sub.empty:
+        return []
+    schluessel = sub["mat"].map(lambda m: tuple(parse_materials(m)))
+    agg = sub.groupby(schluessel)["nettoflaeche"].sum().sort_values(ascending=False)
+    tot = agg.sum() or 1.0
+    raus = []
+    for seq, w in agg.head(k).items():
+        quellen = sub[schluessel == seq].groupby("quelle").size()
+        raus.append((list(seq), w / tot, {q: int(n) for q, n in quellen.items()}))
+    return raus
+
+
 def observed_top(bp, ort, art, k=3):
     sub = df[(df.bauperiode == bp) & (df.ort == ort) & (df.art == art)]
     if sub.empty:
@@ -140,7 +209,8 @@ def observed_top(bp, ort, art, k=3):
 # ---------------------------------------------------------------------------
 # Plausibilitätscheck: dasselbe Modell, das vorhersagt, bewertet auch Eingaben.
 # ---------------------------------------------------------------------------
-VOCAB = {m for seq in df["seq"] for m in seq}
+# Erst hier wird zugewiesen, und nur wenn _laden() ohne Fehler durchlief.
+df, t1, t2, VOCAB = _laden()
 
 
 def _step_probs(seq, bp, ort, art):

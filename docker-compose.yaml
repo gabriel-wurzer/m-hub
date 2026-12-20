@@ -196,6 +196,10 @@ services:
     restart: unless-stopped
     build:
       context: ./m-hub-processing
+    volumes:
+      # Die Zeilen aus dem Nachtlauf. Nur dieser Unterordner, nicht ./data,
+      # sonst verdeckt das Volume den Katalog aus dem Image.
+      - retrain-data:/app/data/nutzer
     environment:
       # Fuer POST /copy: Medien beim Inserieren im Filer kopieren, gestreamt.
       - SEAWEED_FILER_INTERNAL_URL=${SEAWEED_FILER_INTERNAL_URL:-http://seaweed-filer:8888}
@@ -211,6 +215,41 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+
+  # Nachtlauf: zieht die von Nutzer:innen erfassten Bauteile ins Markov-Modell
+  # nach. Laeuft als Dienst mit eigener Uhr statt als Host-cron, damit nichts
+  # auf der Maschine installiert werden muss. Schreibt data/nutzer/ und ruft
+  # danach POST /reload am Plausibilitaets-Dienst. Faellt er aus, rechnet das
+  # Modell mit dem letzten Stand weiter.
+  m-hub-retrain:
+    image: m-hub-plausibility
+    restart: unless-stopped
+    build:
+      context: ./m-hub-processing
+    command: ["python", "nightly_retrain.py", "--schedule", "${RETRAIN_ZEIT:-03:00}"]
+    volumes:
+      - retrain-data:/app/data/nutzer
+    environment:
+      POSTGRES_HOST: m-hub-db
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: mhubdb
+      PLAUSIBILITY_URL: http://m-hub-plausibility:8971
+      # Ohne das laeuft der Container in UTC und RETRAIN_ZEIT=03:00 bedeutet
+      # 04:00 Wiener Zeit im Winter und 05:00 im Sommer. Niemand wuerde das
+      # bemerken, und im Bericht stuende die falsche Uhrzeit.
+      TZ: ${ZEITZONE:-Europe/Vienna}
+    depends_on:
+      m-hub-db:
+        condition: service_healthy
+      m-hub-plausibility:
+        # Absichtlich nur service_started, nicht service_healthy. Dieser Container
+        # traegt die Erholung nach einem abgebrochenen Nachtlauf. Wartete er auf
+        # einen gesunden Dienst, haette man genau dann einen Deadlock, wenn die
+        # Erholung gebraucht wird: der Dienst kommt wegen der ungeprueften Datei
+        # nicht hoch, und wer sie wegraeumen koennte, startet nie.
+        condition: service_started
 
   # Point2IFC: Punktwolke -> reduziertes IFC (async-Job, ein Worker). Schwerer
   # Container (open3d/ifcopenshell); node-red POSTet Upload-Pfad/URL, pollt, bietet
@@ -246,6 +285,7 @@ services:
 
 volumes:
   # declare named value
+  retrain-data:
   pgdata:
   seaweed_data:
   m-hub-backend-deps:
