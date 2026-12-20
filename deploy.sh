@@ -147,6 +147,83 @@ else
   echo "[SKIP] $PRED_GZ missing; skipping period prediction load."
 fi
 
+# -------- Materialhochrechnung aus dem Markov-Modell (Offline-Schnappschuss) --------
+# Erzeugt von m-hub-processing/run_vienna_materials.py --schreiben. Eigene Tabellen,
+# damit der gdal-Reimport von buildings_details oben sie nicht wegraeumt und die
+# m-dab-Basisdaten bmg1..bmg9 unberuehrt bleiben.
+# Schnappschuss haengt an mhub_wien.gpkg: aendert sich der Datensatz, muessen
+# rollout_hier.py UND run_vienna_materials.py --schreiben neu laufen.
+MATMOD_GZ="m-hub-db/building_materials_model.csv.gz"
+MATBP_GZ="m-hub-db/material_model_by_period.csv.gz"
+
+# Die Tabellen entstehen IMMER, auch ohne Schnappschuss: der City-Endpoint fragt sie
+# unbedingt ab, eine fehlende Tabelle laesst ihn mit 500 statt mit dem m-dab-Rueckfall
+# antworten.
+echo "[DB] Ensuring material model tables..."
+$DC exec -T m-hub-db sh -c 'psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB"' <<'SQL'
+-- Beistelltabellen eines frueher abgebrochenen Laufs zuerst weg: sonst bleiben
+-- 165k Zeilen samt Index liegen, bis zufaellig wieder ein vollstaendiger Lauf kommt.
+DROP TABLE IF EXISTS building_materials_model_neu;
+DROP TABLE IF EXISTS material_model_by_period_neu;
+
+-- STANDARDWERTE, NICHT GEEICHT: Rohdichten und Geometriekonstanten sind Richtwerte
+-- (m-hub-processing/apply_materials.py), an keinem Wiener Bestand kalibriert. Die
+-- Massen sind eine Groessenordnung, keine Messung. Masse in Tonnen.
+CREATE TABLE IF NOT EXISTS building_materials_model (
+  bw_geb_id    varchar(10) PRIMARY KEY,
+  bp5          smallint NOT NULL,          -- 1 bis1918, 2 1919-44, 3 1945-79, 4 1980-99, 5 ab2000
+  bp_quelle    text     NOT NULL,          -- bekannt | grob bekannt | geschaetzt
+  volumen_m3   double precision NOT NULL,
+  mmg1 double precision NOT NULL, mmg2 double precision NOT NULL,
+  mmg3 double precision NOT NULL, mmg4 double precision NOT NULL,
+  mmg5 double precision NOT NULL, mmg6 double precision NOT NULL,
+  mmg7 double precision NOT NULL, mmg8 double precision NOT NULL,
+  mmg9 double precision NOT NULL,
+  mmg_sonstige double precision NOT NULL   -- Material ohne passende MDAB-Gruppe
+);
+COMMENT ON TABLE building_materials_model IS
+  'Hochrechnung aus dem Markov-Modell je Gebaeude und MDAB-Materialgruppe. STANDARDWERTE, NICHT GEEICHT.';
+
+CREATE TABLE IF NOT EXISTS material_model_by_period (
+  bp5        smallint NOT NULL,
+  material   text     NOT NULL,
+  gruppe     smallint NOT NULL,            -- MDAB-Gruppe 1..9, 0 = Sonstige
+  volumen_m3 double precision NOT NULL,
+  masse_t    double precision NOT NULL,
+  PRIMARY KEY (bp5, material)
+);
+COMMENT ON TABLE material_model_by_period IS
+  'Dieselbe Hochrechnung nach Bauperiode und Einzelmaterial. STANDARDWERTE, NICHT GEEICHT.';
+SQL
+echo "[OK] Material model tables ready."
+
+if [ -f "$MATMOD_GZ" ] && [ -f "$MATBP_GZ" ]; then
+  echo "[DB] Loading material model projection..."
+  # Erst in Beistelltabellen laden, dann in EINER Transaktion umhaengen. Ein auf halber
+  # Strecke abgebrochener COPY darf den alten Stand nicht leeren: eine leere Modelltabelle
+  # faellt still auf die m-dab-Basisdaten zurueck, die Statistikansicht zeigt dann wieder
+  # die alten Zahlen, ohne dass irgendwo ein Fehler sichtbar waere.
+  $DC exec -T m-hub-db sh -c 'psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB"' <<'SQL'
+CREATE TABLE building_materials_model_neu (LIKE building_materials_model INCLUDING ALL);
+CREATE TABLE material_model_by_period_neu (LIKE material_model_by_period INCLUDING ALL);
+SQL
+  gunzip -c "$MATMOD_GZ" | $DC exec -T m-hub-db sh -c 'psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "\copy building_materials_model_neu FROM STDIN WITH (FORMAT csv, HEADER true)"'
+  gunzip -c "$MATBP_GZ" | $DC exec -T m-hub-db sh -c 'psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "\copy material_model_by_period_neu FROM STDIN WITH (FORMAT csv, HEADER true)"'
+  $DC exec -T m-hub-db sh -c 'psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB"' <<'SQL'
+BEGIN;
+TRUNCATE building_materials_model;
+INSERT INTO building_materials_model SELECT * FROM building_materials_model_neu;
+TRUNCATE material_model_by_period;
+INSERT INTO material_model_by_period SELECT * FROM material_model_by_period_neu;
+COMMIT;
+DROP TABLE building_materials_model_neu;
+DROP TABLE material_model_by_period_neu;
+SQL
+  echo "[OK] Material model projection loaded."
+else
+  echo "[SKIP] $MATMOD_GZ / $MATBP_GZ missing; tables stay as they are."
+fi
+
 # -------- Remaining services --------
 echo "[START] Backend, Upload, Frontend, Postgis-API and SeaweedFS..."
 $DC up -d seaweed-filer m-hub-postgis-api m-hub-backend m-hub-upload m-hub-frontend m-hub-plausibility m-hub-point2ifc

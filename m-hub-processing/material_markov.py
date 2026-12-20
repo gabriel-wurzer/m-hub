@@ -24,7 +24,7 @@ import pandas as pd
 
 # Katalog liegt gebuendelt beim Service. Skript-relativ, damit CWD egal ist:
 # lokal aus m-hub-processing/, im Container aus /app.
-SRC = os.path.join(os.path.dirname(__file__), "data", "aufbauten_katalog.xlsx")   # Wolfgangs Kategorie-Katalog bp1-4 (gemessen, 11 Vermessungen)
+SRC = os.path.join(os.path.dirname(__file__), "data", "aufbauten_katalog.xlsx")   # Wolfgangs Kategorie-Katalog bp1-4 (gemessen, 13 Objekte aus 12 Use Cases)
 BP5 = os.path.join(os.path.dirname(__file__), "data", "bp5_referenz.csv")          # ab 2000: Wolfgang-Referenz (KI-Vorschlag, keine Messung)
 NUTZER = os.path.join(os.path.dirname(__file__), "data", "nutzer", "nutzer_aufbauten.csv")  # erzeugt vom Nachtlauf (nightly_retrain.py), liegt im geteilten Volume
 S, E = "<S>", "<E>"

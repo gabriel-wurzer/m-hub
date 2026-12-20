@@ -25,8 +25,9 @@ interface StockRow {
 
 /**
  * Materiallager (urban stock / anthropogenes Lager) — stadtweite Materialbilanz
- * des Wiener Gebaeudebestands aus der M-DAB, nach Bauperiode. Speist Tabelle UND
- * CSV-Download aus derselben Quelle (dem City-Endpoint), kein zweiter Datenpfad.
+ * des Wiener Gebaeudebestands nach Bauperiode, hochgerechnet aus dem Markov-Modell
+ * (Standardwerte, nicht geeicht). Speist Tabelle UND CSV-Download aus derselben
+ * Quelle (dem City-Endpoint), kein zweiter Datenpfad.
  */
 @Component({
   selector: 'app-urban-stock',
@@ -54,6 +55,10 @@ export class UrbanStockComponent implements OnInit {
   materialsPieChartOptions: EChartsOption = {};
   /** 'gesamt' oder eine Bauperiode (row.period) — steuert die Pie. */
   selectedPeriod = 'gesamt';
+
+  /** Kopfzeilen der CSV: woher die Zahlen kommen und wie viele Gebaeude dahinterstehen. */
+  quelle = '';
+  hinweis = '';
 
   isLoading = false;
   isDownloading = false;
@@ -118,6 +123,14 @@ export class UrbanStockComponent implements OnInit {
       this.errorMessage = 'Unerwartetes Datenformat.';
       return;
     }
+    // Kopfblock vor der Tabelle: 'Quelle;...' und 'Hinweis;...' setzt der City-Endpoint.
+    const kopf = (schluessel: string) => {
+      const line = lines.slice(0, headerIdx).find(l => l.startsWith(schluessel + ';'));
+      return line ? line.slice(schluessel.length + 1).trim() : '';
+    };
+    this.quelle = kopf('Quelle');
+    this.hinweis = kopf('Hinweis');
+
     const header = lines[headerIdx].split(';');
     this.groupLabels = header.slice(2).map(h => h.replace(/\s*\[t\]\s*$/, ''));
     this.rows = [];

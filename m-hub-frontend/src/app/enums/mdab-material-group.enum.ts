@@ -12,5 +12,7 @@ export enum MdabMaterialGroup {
     mg_7 = 'Polystyrol',
     mg_8 = 'Gipsplatten, Gips',
     mg_9 = 'Sand, Kies, Stein',
+    /** Material ohne passende MDAB-Gruppe (nur in der Markov-Hochrechnung). */
+    mg_0 = 'Sonstige',
   } 
   

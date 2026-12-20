@@ -3,8 +3,13 @@
     <div class="us-title">
       <h1>Material&shy;zusammensetzung des Wiener Gebäudebestands</h1>
       <p class="us-sub">
-        Geschätzter Materialbestand von rund 165.000 Gebäuden in Wien, aufgeschlüsselt nach
-        Bauperiode und Materialgruppe. Angaben in Millionen Tonnen.
+        Hochgerechneter Materialbestand aller Wiener Gebäude, aufgeschlüsselt nach Bauperiode
+        und Materialgruppe. Angaben in Millionen Tonnen.
+      </p>
+      <p *ngIf="quelle || hinweis" class="us-note">
+        <span *ngIf="quelle">{{ quelle }}</span>
+        <span *ngIf="quelle && hinweis">. </span>
+        <span *ngIf="hinweis">{{ hinweis }}</span>
       </p>
       <app-data-source-note class="us-source" />
     </div>

@@ -12,6 +12,11 @@ if poly.crs is None: poly=poly.set_crs(31256)
 poly=poly.to_crs(4326)
 pts=gpd.GeoDataFrame(df,geometry=gpd.points_from_xy(df.cx,df.cy),crs=4326)
 jj=gpd.sjoin(pts,poly,how="left",predicate="within"); jj=jj[~jj.index.duplicated(keep="first")]; df["gt_raw"]=jj["OBJ_STR2_TXT"].values
+# "1919-1945" ist KEIN Tippfehler und wird NICHT auf "1919-1944" vereinheitlicht:
+# es ist die Grobklasse der Stadt-Wien-Gebaeudetypologie, deren Fenster 1945
+# einschliesst. Die Feinklasse bp5=2 heisst dagegen "1919-1944" (siehe N5 unten).
+# Die Grobklasse umzubenennen wuerde die Typologiegrenze falsch darstellen; in der
+# Anzeige (period.enum.ts, flows.json, N5) steht ohnehin ueberall "1919-1944".
 def gt3(s):
     s=str(s).replace(" ","")
     return "nach 1945" if s=="nach1945" else "1919-1945" if s.startswith("1919") else ("bis 1918" if s in ("vor1848","1848-1918","1849-1859") else None)

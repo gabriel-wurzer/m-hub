@@ -14,6 +14,7 @@ export const MATERIAL_GROUP_COLORS: Record<MdabMaterialGroup, string> = {
   [MdabMaterialGroup.mg_7]: '#fc8452',
   [MdabMaterialGroup.mg_8]: '#9a60b4',
   [MdabMaterialGroup.mg_9]: '#ea7ccc',
+  [MdabMaterialGroup.mg_0]: '#9aa0a6',
 };
 
 /**
@@ -30,6 +31,7 @@ const MATERIAL_GROUP_SLICE_ORDER: string[] = [
   MdabMaterialGroup.mg_4,
   MdabMaterialGroup.mg_5,
   MdabMaterialGroup.mg_6,
+  MdabMaterialGroup.mg_0,
 ];
 
 /** Colour of a material group by its number (1-9, as in bmg1..bmg9). */
