@@ -26,7 +26,10 @@ import material_markov as mk
 import material_thickness as th
 
 
-# Rohdichten [kg/m3], erster Wurf mit Standardwerten (spaeter verfeinern).
+# Rohdichten [kg/m3] — STANDARDWERTE, NICHT GEEICHT. Literatur-/Richtwerte, an
+# keinem Wiener Bestand kalibriert. Jede damit gerechnete Masse ist eine
+# Groessenordnung, keine Messung; die Tabelle building_materials_model traegt
+# dieselbe Kennzeichnung in ihrem Kommentar.
 DENSITY = {
     "Ziegel": 1800, "Vollziegel": 2000, "Beton": 2300, "STB": 2400,
     "Leichtbeton": 1200, "Betonfertigteil": 2400, "Betonträger/Untezug": 2400,
@@ -47,6 +50,14 @@ DENSITY = {
     "Pfosten": 500, "Säulen": 500, "Dippelbaum": 500, "Dippelboden": 500, "Tramdecke": 500,
     "Wandverkleidung": 500, "Unterkonstruktion": 500, "Ausfachung": 500, "Ausspreizung": 500,
     "Aussteifung": 500,
+    # Katalogvokabular, das bis 2026-12-20 ohne Dichte war und still in
+    # DENSITY_DEFAULT (1500) lief — Mineralwolle damit 30-fach zu schwer.
+    "Mineralwolle": 50, "Rigips": 900, "Teppich": 200, "Laminat": 850,
+    "Linoleum": 1200, "PVC": 1400, "Kautschuk": 1400, "Diverse Kunststoffe": 1200,
+    "Naturstein": 2600, "Kunststein": 2200, "Steinzeug": 2200, "Fliesen": 2000,
+    "Fliesenkleber": 1500, "Eternit": 1700, "Asphalt": 2300, "Schlacke": 1200,
+    "Ytong": 500, "Blähbeton": 800, "Stroh": 100,
+    "Aluminium": 2700, "Kupfer": 8900,
 }
 DENSITY_DEFAULT = 1500   # unmapped -> mittleres Mineral
 
